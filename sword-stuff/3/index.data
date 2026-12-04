@@ -1,0 +1,2175 @@
+
+
+#
+#
+#
+
+
+
+
+
+START_NEW_QUADRIC_SHAPE name="hip-cylinder"
+QUADRIC_SHAPE_CYLINDER quality="8" radius-top="1" radius-bottom="1" height="2" closed-top="1" closed-bottom="1"
+QUADRIC_SHAPE_DATA color="0, 128, 0, 0" per-faces-normals="0"
+QUADRIC_SHAPE_TRANSFORMS push-rotation="-90, 1,0,0"
+QUADRIC_SHAPE_CREATE
+
+START_NEW_QUADRIC_SHAPE name="hip-left-sphere"
+QUADRIC_SHAPE_SPHERE quality="1" radius="1.0"
+QUADRIC_SHAPE_DATA color="0, 128, 0, 0" per-faces-normals="0"
+QUADRIC_SHAPE_TRANSFORMS push-translation="0,-1,0"
+QUADRIC_SHAPE_CREATE
+
+START_NEW_QUADRIC_SHAPE name="hip-right-sphere"
+QUADRIC_SHAPE_SPHERE quality="1" radius="1.0"
+QUADRIC_SHAPE_DATA color="0, 128, 0, 0" per-faces-normals="0"
+QUADRIC_SHAPE_TRANSFORMS push-translation="0,1,0"
+QUADRIC_SHAPE_CREATE
+
+
+CREATE_NEW_QUADRIC_SHAPE_GROUP \
+  name="hip-shape" \
+      add-shape="hip-cylinder" \
+      add-shape="hip-left-sphere" \
+      add-shape="hip-right-sphere" \
+
+
+
+
+START_NEW_QUADRIC_SHAPE name="upper-leg-cylinder-top"
+QUADRIC_SHAPE_CYLINDER quality="8" radius-top="1" radius-bottom="1" height="2" closed-top="1" closed-bottom="1"
+QUADRIC_SHAPE_DATA color="0, 128, 0, 0" per-faces-normals="0"
+QUADRIC_SHAPE_TRANSFORMS push-translation="1,0,0" push-rotation="-90, 0,1,0"
+QUADRIC_SHAPE_CREATE
+
+
+START_NEW_QUADRIC_SHAPE name="upper-leg-cylinder-down"
+QUADRIC_SHAPE_CYLINDER quality="4" radius-top="1" radius-bottom="0.5" height="2" closed-top="1" closed-bottom="1"
+QUADRIC_SHAPE_DATA color="0, 128, 0, 0" per-faces-normals="0"
+QUADRIC_SHAPE_TRANSFORMS push-translation="3,0,0" push-rotation="-90, 0,1,0"
+QUADRIC_SHAPE_CREATE
+
+START_NEW_QUADRIC_SHAPE name="upper-leg-sphere-joint-knee"
+QUADRIC_SHAPE_SPHERE quality="0" radius="0.5"
+QUADRIC_SHAPE_DATA color="0, 128, 0, 0" per-faces-normals="0"
+QUADRIC_SHAPE_TRANSFORMS push-translation="4,0,0"
+QUADRIC_SHAPE_CREATE
+
+
+
+
+
+START_NEW_QUADRIC_SHAPE name="upper-leg-sphere-armor-box"
+QUADRIC_SHAPE_BOX   size="2.5, 1.5, 0.25"
+QUADRIC_SHAPE_DATA color="64, 64, 64, 255" per-faces-normals="0"
+QUADRIC_SHAPE_TRANSFORMS push-translation="2.25,0,1.0" push-rotation="10, 0,1,0"
+QUADRIC_SHAPE_CREATE
+
+
+START_NEW_QUADRIC_SHAPE name="upper-leg-sphere-joint-armor-box"
+QUADRIC_SHAPE_BOX   size="1.5, 1.5, 0.25"
+QUADRIC_SHAPE_DATA color="32, 32, 32, 255" per-faces-normals="0"
+QUADRIC_SHAPE_TRANSFORMS push-translation="4,0,0.75" push-rotation="30, 0,1,0" push-rotation="45, 0,0,1"
+QUADRIC_SHAPE_CREATE
+
+
+
+CREATE_NEW_QUADRIC_SHAPE_GROUP \
+  name="upper-leg-shape" \
+      add-shape="upper-leg-cylinder-top" \
+      add-shape="upper-leg-cylinder-down" \
+      add-shape="upper-leg-sphere-joint-knee" \
+      \
+      add-shape="upper-leg-sphere-armor-box" \
+      add-shape="upper-leg-sphere-joint-armor-box" \
+
+
+
+
+
+START_NEW_QUADRIC_SHAPE name="lower-leg-cylinder-top"
+QUADRIC_SHAPE_CYLINDER quality="4" radius-top="0.5" radius-bottom="1" height="2" closed-top="1" closed-bottom="1"
+QUADRIC_SHAPE_DATA color="0, 128, 0, 0" per-faces-normals="0"
+QUADRIC_SHAPE_TRANSFORMS push-translation="1,0,0" push-rotation="-90, 0,1,0"
+QUADRIC_SHAPE_CREATE
+
+START_NEW_QUADRIC_SHAPE name="lower-leg-cylinder-down"
+QUADRIC_SHAPE_CYLINDER quality="4" radius-top="1" radius-bottom="0.5" height="1" closed-top="1" closed-bottom="1"
+QUADRIC_SHAPE_DATA color="0, 128, 0, 0" per-faces-normals="0"
+QUADRIC_SHAPE_TRANSFORMS push-translation="2.5,0,0" push-rotation="-90, 0,1,0"
+QUADRIC_SHAPE_CREATE
+
+START_NEW_QUADRIC_SHAPE name="lower-leg-sphere-joint-foot"
+QUADRIC_SHAPE_SPHERE quality="0" radius="0.5"
+QUADRIC_SHAPE_DATA color="0, 128, 0, 0" per-faces-normals="0"
+QUADRIC_SHAPE_TRANSFORMS push-translation="3,0,0"
+QUADRIC_SHAPE_CREATE
+
+
+
+
+START_NEW_QUADRIC_SHAPE name="lower-leg-sphere-armor-box"
+QUADRIC_SHAPE_BOX   size="2.5, 1.5, 0.25"
+QUADRIC_SHAPE_DATA color="64, 64, 64, 255" per-faces-normals="0"
+QUADRIC_SHAPE_TRANSFORMS push-translation="1.25,0,0.75" push-rotation="-10, 0,1,0"
+QUADRIC_SHAPE_CREATE
+
+
+
+
+CREATE_NEW_QUADRIC_SHAPE_GROUP \
+  name="lower-leg-shape" \
+      add-shape="lower-leg-cylinder-top" \
+      add-shape="lower-leg-cylinder-down" \
+      add-shape="lower-leg-sphere-joint-foot" \
+      \
+      add-shape="lower-leg-sphere-armor-box" \
+
+
+
+START_NEW_QUADRIC_SHAPE name="foot-box"
+QUADRIC_SHAPE_CYLINDER quality="4" radius-top="0.75" radius-bottom="0.55" height="2" closed-top="1" closed-bottom="1"
+QUADRIC_SHAPE_DATA color="64, 64, 64, 255" per-faces-normals="0" per-faces-normals="0"
+QUADRIC_SHAPE_TRANSFORMS push-translation="0,0,0.25" push-rotation="-85, 0,1,0" push-rotation="45, 0,0,1" push-translation="0,0,-0.6"
+QUADRIC_SHAPE_CREATE
+
+
+
+
+
+#
+#
+#
+
+START_NEW_SKELETON_MODEL name="model-legs"
+
+NEW_BONE    name="hip"   length="1"
+
+NEW_BONE    name="left-leg-upper"                           length="4"   position="0,1,0"  rotation="90,   0,1,0"
+NEW_BONE    name="left-leg-lower" parent="left-leg-upper"   length="4"   position="4,0,0"
+NEW_BONE    name="left-foot"      parent="left-leg-lower"   length="1.5" position="4,0,0"  rotation="90,   0,1,0"
+
+NEW_BONE    name="right-leg-upper"                           length="4"   position="0,-1,0"  rotation="90,   0,1,0"
+NEW_BONE    name="right-leg-lower" parent="right-leg-upper"  length="4"   position="4,0,0"
+NEW_BONE    name="right-foot"      parent="right-leg-lower"  length="1.5" position="4,0,0"  rotation="-90,   0,1,0"
+
+
+ADD_SHAPE_TO_BONE  name="hip"  add-group-shape="hip-shape"
+
+ADD_SHAPE_TO_BONE  name="left-leg-upper"    add-group-shape="upper-leg-shape"
+ADD_SHAPE_TO_BONE  name="left-leg-lower"    add-group-shape="lower-leg-shape"
+ADD_SHAPE_TO_BONE  name="left-foot"    add-shape="foot-box"
+
+ADD_SHAPE_TO_BONE  name="right-leg-upper"    add-group-shape="upper-leg-shape"
+ADD_SHAPE_TO_BONE  name="right-leg-lower"    add-group-shape="lower-leg-shape"
+ADD_SHAPE_TO_BONE  name="right-foot"    add-shape="foot-box"
+
+
+SKELETON_MODEL_CREATE
+
+
+
+
+
+
+START_NEW_ANIMATION   name="anim-legs-idle"   model-name="model-legs"   loop="1"
+
+# left first
+ANIMATION_NEW_FRAME duration="0.5"
+  ANIMATION_IK_FRAME_BONE   reverted="0"     parent-name="left-leg-upper"     child-name="left-leg-lower"       target="1,7"
+  ANIMATION_IK_FRAME_FORWARD_AXIS name="left-foot"    forward-axis="1,0,0"
+  ANIMATION_IK_FRAME_BONE   reverted="0"     parent-name="right-leg-upper"    child-name="right-leg-lower"     target="-1,7"   add-rotation="-10, 0,0,1"
+  ANIMATION_IK_FRAME_FORWARD_AXIS name="right-foot"    forward-axis="1,0,0"
+
+# left first
+ANIMATION_NEW_FRAME duration="0.5"
+  ANIMATION_IK_FRAME_BONE   reverted="0"     parent-name="left-leg-upper"     child-name="left-leg-lower"       target="1,7"
+  ANIMATION_IK_FRAME_FORWARD_AXIS name="left-foot"    forward-axis="1,0,0"
+  ANIMATION_IK_FRAME_BONE   reverted="0"     parent-name="right-leg-upper"    child-name="right-leg-lower"     target="-1,7"  add-rotation="-10, 0,0,1"
+  ANIMATION_IK_FRAME_FORWARD_AXIS name="right-foot"    forward-axis="1,0,0"
+
+ANIMATION_CREATE
+
+
+
+
+
+
+
+START_NEW_ANIMATION   name="anim-legs-walk"   model-name="model-legs"   loop="1"
+
+# transition
+ANIMATION_NEW_FRAME duration="0.125"
+  ANIMATION_IK_FRAME_BONE   reverted="0"     parent-name="left-leg-upper"     child-name="left-leg-lower"     target="  0,7"    add-rotation="-5, 0,1,0"
+  ANIMATION_IK_FRAME_FORWARD_AXIS name="left-foot"    forward-axis="1,0,0"
+  ANIMATION_IK_FRAME_BONE   reverted="0"     parent-name="right-leg-upper"    child-name="right-leg-lower"    target="  0,6"
+  ANIMATION_IK_FRAME_FORWARD_AXIS name="right-foot"    forward-axis="1,0,0"
+
+# right first
+ANIMATION_NEW_FRAME duration="0.125"
+  ANIMATION_IK_FRAME_BONE   reverted="0"     parent-name="left-leg-upper"     child-name="left-leg-lower"     target=" -3,7"    add-rotation="-5, 0,1,0"
+  ANIMATION_IK_FRAME_FORWARD_AXIS name="left-foot"    forward-axis="1,0,0"
+  ANIMATION_IK_FRAME_BONE   reverted="0"     parent-name="right-leg-upper"    child-name="right-leg-lower"    target="  3,7"    add-rotation="+10, 0,0,1"   add-rotation="+5, 0,1,0"
+  ANIMATION_IK_FRAME_FORWARD_AXIS name="right-foot"    forward-axis="1,0,0"
+
+# transition
+ANIMATION_NEW_FRAME duration="0.125"
+  ANIMATION_IK_FRAME_BONE   reverted="0"     parent-name="left-leg-upper"     child-name="left-leg-lower"     target="  0,6"
+  ANIMATION_IK_FRAME_FORWARD_AXIS name="left-foot"    forward-axis="1,0,0"
+  ANIMATION_IK_FRAME_BONE   reverted="0"     parent-name="right-leg-upper"    child-name="right-leg-lower"    target="  0,7"    add-rotation="+5,  0,1,0"
+  ANIMATION_IK_FRAME_FORWARD_AXIS name="right-foot"    forward-axis="1,0,0"
+
+# left first
+ANIMATION_NEW_FRAME duration="0.125"
+  ANIMATION_IK_FRAME_BONE   reverted="0"     parent-name="left-leg-upper"     child-name="left-leg-lower"     target="  3,7"    add-rotation="-10, 0,0,1"  add-rotation="-5, 0,1,0"
+  ANIMATION_IK_FRAME_FORWARD_AXIS name="left-foot"    forward-axis="1,0,0"
+  ANIMATION_IK_FRAME_BONE   reverted="0"     parent-name="right-leg-upper"    child-name="right-leg-lower"    target=" -3,7"    add-rotation="+5, 0,1,0"
+  ANIMATION_IK_FRAME_FORWARD_AXIS name="right-foot"    forward-axis="1,0,0"
+
+ANIMATION_CREATE
+
+
+
+
+
+
+
+
+
+
+
+START_NEW_ANIMATION   name="anim-legs-run"   model-name="model-legs"   loop="1"
+
+# transition
+ANIMATION_NEW_FRAME duration="0.1"
+  ANIMATION_IK_FRAME_BONE   reverted="0"     parent-name="left-leg-upper"     child-name="left-leg-lower"     target=" -5, 4"    add-rotation="-5, 0,1,0"
+  ANIMATION_IK_FRAME_FORWARD_AXIS name="left-foot"    forward-axis="1,0,-0.5"
+  ANIMATION_IK_FRAME_BONE   reverted="0"     parent-name="right-leg-upper"    child-name="right-leg-lower"    target="  3, 6"
+  ANIMATION_IK_FRAME_FORWARD_AXIS name="right-foot"    forward-axis="1,0,-0.5"
+
+# right first
+ANIMATION_NEW_FRAME duration="0.1"
+  ANIMATION_IK_FRAME_BONE   reverted="0"     parent-name="left-leg-upper"     child-name="left-leg-lower"     target="  0, 5"      add-rotation="-5, 0,1,0"
+  ANIMATION_IK_FRAME_FORWARD_AXIS name="left-foot"    forward-axis="1,0,0"
+  ANIMATION_IK_FRAME_BONE   reverted="0"     parent-name="right-leg-upper"    child-name="right-leg-lower"    target="  0, 7"      add-rotation="+10, 0,0,1"    add-rotation="+5, 0,1,0"
+  ANIMATION_IK_FRAME_FORWARD_AXIS name="right-foot"    forward-axis="1,0,-0.5"
+
+# transition
+ANIMATION_NEW_FRAME duration="0.1"
+  ANIMATION_IK_FRAME_BONE   reverted="0"     parent-name="left-leg-upper"     child-name="left-leg-lower"     target="  3, 6"
+  ANIMATION_IK_FRAME_FORWARD_AXIS name="left-foot"    forward-axis="1,0,-0.5"
+  ANIMATION_IK_FRAME_BONE   reverted="0"     parent-name="right-leg-upper"    child-name="right-leg-lower"    target=" -5, 4"    add-rotation="+5, 0,1,0"
+  ANIMATION_IK_FRAME_FORWARD_AXIS name="right-foot"    forward-axis="1,0,-0.5"
+
+# left first
+ANIMATION_NEW_FRAME duration="0.1"
+  ANIMATION_IK_FRAME_BONE   reverted="0"     parent-name="left-leg-upper"     child-name="left-leg-lower"     target="  0, 7"     add-rotation="-10, 0,0,1"    add-rotation="-5, 0,1,0"
+  ANIMATION_IK_FRAME_FORWARD_AXIS name="left-foot"    forward-axis="1,0,0"
+  ANIMATION_IK_FRAME_BONE   reverted="0"     parent-name="right-leg-upper"    child-name="right-leg-lower"    target=" -3, 5"     add-rotation="+5, 0,1,0"
+  ANIMATION_IK_FRAME_FORWARD_AXIS name="right-foot"    forward-axis="1,0,-0.5"
+
+ANIMATION_CREATE
+
+
+
+
+
+
+
+
+START_NEW_ANIMATION   name="anim-legs-strafe"   model-name="model-legs"   loop="1"
+
+ANIMATION_NEW_FRAME duration="0.06125"
+  ANIMATION_IK_FRAME_BONE   reverted="0"     parent-name="left-leg-upper"     child-name="left-leg-lower"      target=" 0, 7"
+  ANIMATION_IK_FRAME_FORWARD_AXIS name="left-foot"    forward-axis="1,0,0"
+  ANIMATION_IK_FRAME_BONE   reverted="0"     parent-name="right-leg-upper"    child-name="right-leg-lower"     target=" 0, 7"
+  ANIMATION_IK_FRAME_FORWARD_AXIS name="right-foot"    forward-axis="1,0,0"
+
+ANIMATION_NEW_FRAME duration="0.06125"
+  ANIMATION_IK_FRAME_BONE   reverted="0"     parent-name="left-leg-upper"     child-name="left-leg-lower"      target=" 0, 6"    add-rotation="+10, 1,0,0"
+  ANIMATION_IK_FRAME_FORWARD_AXIS name="left-foot"    forward-axis="1,0,0"
+  ANIMATION_IK_FRAME_BONE   reverted="0"     parent-name="right-leg-upper"    child-name="right-leg-lower"     target=" 0, 7"    add-rotation="-10, 1,0,0"
+  ANIMATION_IK_FRAME_FORWARD_AXIS name="right-foot"    forward-axis="1,0,0"
+
+ANIMATION_NEW_FRAME duration="0.06125"
+  ANIMATION_IK_FRAME_BONE   reverted="0"     parent-name="left-leg-upper"     child-name="left-leg-lower"      target=" 0, 7"    add-rotation="+20, 1,0,0"
+  ANIMATION_IK_FRAME_FORWARD_AXIS name="left-foot"    forward-axis="1,0,0"
+  ANIMATION_IK_FRAME_BONE   reverted="0"     parent-name="right-leg-upper"    child-name="right-leg-lower"     target=" 0, 7"    add-rotation="-20, 1,0,0"
+  ANIMATION_IK_FRAME_FORWARD_AXIS name="right-foot"    forward-axis="1,0,0"
+
+ANIMATION_NEW_FRAME duration="0.06125"
+  ANIMATION_IK_FRAME_BONE   reverted="0"     parent-name="left-leg-upper"     child-name="left-leg-lower"      target=" 0, 7"    add-rotation="+10, 1,0,0"
+  ANIMATION_IK_FRAME_FORWARD_AXIS name="left-foot"    forward-axis="1,0,0"
+  ANIMATION_IK_FRAME_BONE   reverted="0"     parent-name="right-leg-upper"    child-name="right-leg-lower"     target=" 0, 6"    add-rotation="-10, 1,0,0"
+  ANIMATION_IK_FRAME_FORWARD_AXIS name="right-foot"    forward-axis="1,0,0"
+
+ANIMATION_CREATE
+
+
+#
+#
+#
+
+
+
+
+START_NEW_QUADRIC_SHAPE name="chest-lower-cylinder"
+QUADRIC_SHAPE_CYLINDER quality="8" radius-top="1.5" radius-bottom="1" height="3" closed-top="0" closed-bottom="1"
+QUADRIC_SHAPE_DATA color="0, 128, 0, 0" per-faces-normals="0"
+QUADRIC_SHAPE_TRANSFORMS push-translation="0,0,1.5" push-scale="1,1.5,1"
+QUADRIC_SHAPE_CREATE
+
+START_NEW_QUADRIC_SHAPE name="chest-upper-cylinder"
+#QUADRIC_SHAPE_CYLINDER quality="4" radius-top="1" radius-bottom="1.5" height="2" closed-top="0" closed-bottom="0"
+QUADRIC_SHAPE_CYLINDER quality="8" radius-top="1" radius-bottom="1.5" height="2" closed-top="0" closed-bottom="0"
+QUADRIC_SHAPE_DATA color="0, 128, 0, 0" per-faces-normals="0"
+QUADRIC_SHAPE_TRANSFORMS push-translation="0,0,4" push-scale="1,1.5,1"
+QUADRIC_SHAPE_CREATE
+
+START_NEW_QUADRIC_SHAPE name="chest-shoulder-cylinder"
+#QUADRIC_SHAPE_CYLINDER quality="4" radius-top="1" radius-bottom="1" height="4" closed-top="0" closed-bottom="0"
+QUADRIC_SHAPE_CYLINDER quality="8" radius-top="1" radius-bottom="1" height="4" closed-top="0" closed-bottom="0"
+QUADRIC_SHAPE_DATA color="0, 128, 0, 0" per-faces-normals="0"
+QUADRIC_SHAPE_TRANSFORMS push-translation="0,0,5" push-rotation="-90, 1,0,0"
+QUADRIC_SHAPE_CREATE
+
+START_NEW_QUADRIC_SHAPE name="chest-left-shoulder-sphere"
+#QUADRIC_SHAPE_SPHERE quality="0" radius="1.0"
+QUADRIC_SHAPE_SPHERE quality="1" radius="1.0"
+QUADRIC_SHAPE_DATA color="0, 128, 0, 0" per-faces-normals="0"
+QUADRIC_SHAPE_TRANSFORMS push-translation="0,2,5"
+QUADRIC_SHAPE_CREATE
+
+START_NEW_QUADRIC_SHAPE name="chest-right-shoulder-sphere"
+#QUADRIC_SHAPE_SPHERE quality="0" radius="1.0"
+QUADRIC_SHAPE_SPHERE quality="1" radius="1.0"
+QUADRIC_SHAPE_DATA color="0, 128, 0, 0" per-faces-normals="0"
+QUADRIC_SHAPE_TRANSFORMS push-translation="0,-2,5"
+QUADRIC_SHAPE_CREATE
+
+
+START_NEW_QUADRIC_SHAPE name="chest-backpack-box"
+QUADRIC_SHAPE_BOX   size="1, 3, 4"
+QUADRIC_SHAPE_DATA color="0, 64, 0, 255" per-faces-normals="0"
+QUADRIC_SHAPE_TRANSFORMS push-translation="-1,0,3"
+QUADRIC_SHAPE_CREATE
+
+START_NEW_QUADRIC_SHAPE name="chest-backpack-box-left"
+QUADRIC_SHAPE_BOX   size="1, 0.2, 3.5"
+QUADRIC_SHAPE_DATA color="100, 150, 100, 0" per-faces-normals="0"
+QUADRIC_SHAPE_TRANSFORMS push-translation="-1.3,-1,3"
+QUADRIC_SHAPE_CREATE
+
+START_NEW_QUADRIC_SHAPE name="chest-backpack-box-right"
+QUADRIC_SHAPE_BOX   size="1, 0.2, 3.5"
+QUADRIC_SHAPE_DATA color="100, 150, 100, 0" per-faces-normals="0"
+QUADRIC_SHAPE_TRANSFORMS push-translation="-1.3,+1,3"
+QUADRIC_SHAPE_CREATE
+
+START_NEW_QUADRIC_SHAPE name="chest-backpack-torus-left"
+#QUADRIC_SHAPE_TORUS ring-quality="8" tube-quality="4" ring-radius="1.3" tube-radius="0.125"
+QUADRIC_SHAPE_TORUS ring-quality="12" tube-quality="4" ring-radius="1.3" tube-radius="0.125"
+QUADRIC_SHAPE_DATA color="0, 64, 0, 255" per-faces-normals="0" per-faces-normals="1"
+QUADRIC_SHAPE_TRANSFORMS push-translation="0,+1.5,3.9" push-rotation="100, 1,0,0" push-scale="1,1.5,1"
+QUADRIC_SHAPE_CREATE
+
+START_NEW_QUADRIC_SHAPE name="chest-backpack-torus-right"
+#QUADRIC_SHAPE_TORUS ring-quality="8" tube-quality="4" ring-radius="1.3" tube-radius="0.125"
+QUADRIC_SHAPE_TORUS ring-quality="12" tube-quality="4" ring-radius="1.3" tube-radius="0.125"
+QUADRIC_SHAPE_DATA color="0, 64, 0, 255" per-faces-normals="0" per-faces-normals="1"
+QUADRIC_SHAPE_TRANSFORMS push-translation="0,-1.5,3.9" push-rotation="-100, 1,0,0" push-scale="1,1.5,1"
+QUADRIC_SHAPE_CREATE
+
+
+
+START_NEW_QUADRIC_SHAPE name="chest-frontpack-top-box"
+QUADRIC_SHAPE_BOX   size="0.25, 2.5, 1.8"
+QUADRIC_SHAPE_DATA color="64, 64, 64, 255" per-faces-normals="0"
+QUADRIC_SHAPE_TRANSFORMS push-translation="+1.5,0,3.8"
+QUADRIC_SHAPE_CREATE
+
+START_NEW_QUADRIC_SHAPE name="chest-frontpack-bottom-box"
+QUADRIC_SHAPE_BOX   size="0.25, 3.0, 2.0"
+QUADRIC_SHAPE_DATA color="64, 64, 64, 255" per-faces-normals="0"
+QUADRIC_SHAPE_TRANSFORMS push-translation="+1.25,0,1.7" push-rotation="10, 0,1,0"
+QUADRIC_SHAPE_CREATE
+
+
+
+CREATE_NEW_QUADRIC_SHAPE_GROUP \
+  name="chest-body-shape" \
+    \
+    add-shape="chest-lower-cylinder" \
+    add-shape="chest-upper-cylinder" \
+    add-shape="chest-left-shoulder-sphere" \
+    add-shape="chest-right-shoulder-sphere" \
+    add-shape="chest-shoulder-cylinder" \
+
+
+CREATE_NEW_QUADRIC_SHAPE_GROUP \
+  name="chest-backpack-shape" \
+    add-shape="chest-backpack-box" \
+    add-shape="chest-backpack-box-left" \
+    add-shape="chest-backpack-box-right" \
+    add-shape="chest-backpack-torus-left" \
+    add-shape="chest-backpack-torus-right" \
+
+CREATE_NEW_QUADRIC_SHAPE_GROUP \
+  name="chest-armor-shape" \
+    add-shape="chest-frontpack-top-box" \
+    add-shape="chest-frontpack-bottom-box" \
+
+CREATE_NEW_QUADRIC_SHAPE_GROUP \
+  name="chest-shape" \
+    add-group-shape="chest-body-shape" \
+    add-group-shape="chest-backpack-shape" \
+    add-group-shape="chest-armor-shape" \
+
+
+
+
+
+START_NEW_QUADRIC_SHAPE name="head-sphere"
+#QUADRIC_SHAPE_SPHERE quality="1" radius="1.5"
+QUADRIC_SHAPE_SPHERE quality="1" radius="1.5"
+QUADRIC_SHAPE_DATA color="64, 64, 128, 255" per-faces-normals="0"
+QUADRIC_SHAPE_TRANSFORMS push-scale="0.75,0.75,1"
+QUADRIC_SHAPE_CREATE
+
+
+
+START_NEW_QUADRIC_SHAPE name="upper-arm-cylinder"
+#QUADRIC_SHAPE_CYLINDER quality="4" radius-top="0.75" radius-bottom="1" height="3" closed-top="1" closed-bottom="1"
+QUADRIC_SHAPE_CYLINDER quality="8" radius-top="0.75" radius-bottom="1" height="3" closed-top="1" closed-bottom="1"
+QUADRIC_SHAPE_DATA color="0, 128, 0, 0" per-faces-normals="0"
+QUADRIC_SHAPE_TRANSFORMS push-translation="1.5,0,0" push-rotation="90, 0,1,0"
+QUADRIC_SHAPE_CREATE
+
+START_NEW_QUADRIC_SHAPE name="lower-arm-cylinder"
+#QUADRIC_SHAPE_CYLINDER quality="4" radius-top="0.75" radius-bottom="0.75" height="3" closed-top="1" closed-bottom="1"
+QUADRIC_SHAPE_CYLINDER quality="8" radius-top="0.75" radius-bottom="0.75" height="3" closed-top="1" closed-bottom="1"
+QUADRIC_SHAPE_DATA color="0, 128, 0, 0" per-faces-normals="0"
+QUADRIC_SHAPE_TRANSFORMS push-translation="1.5,0,0" push-rotation="90, 0,1,0"
+QUADRIC_SHAPE_CREATE
+
+START_NEW_QUADRIC_SHAPE name="arm-sphere"
+#QUADRIC_SHAPE_SPHERE quality="0" radius="0.75"
+QUADRIC_SHAPE_SPHERE quality="1" radius="0.75"
+QUADRIC_SHAPE_DATA color="0, 128, 0, 0" per-faces-normals="0"
+QUADRIC_SHAPE_TRANSFORMS push-translation="3,0,0"
+QUADRIC_SHAPE_CREATE
+
+
+
+
+START_NEW_QUADRIC_SHAPE name="left-arm-armor-box"
+QUADRIC_SHAPE_BOX   size="2.5, 0.25, 1.0"
+QUADRIC_SHAPE_DATA color="64, 64, 64, 255" per-faces-normals="0"
+QUADRIC_SHAPE_TRANSFORMS push-translation="1.0, 1.0, 0.0"
+QUADRIC_SHAPE_CREATE
+
+
+
+
+START_NEW_QUADRIC_SHAPE name="right-arm-armor-box"
+QUADRIC_SHAPE_BOX   size="2.5, 0.25, 1.0"
+QUADRIC_SHAPE_DATA color="64, 64, 64, 255" per-faces-normals="0"
+QUADRIC_SHAPE_TRANSFORMS push-translation="1.0, -1.0, 0.0"
+QUADRIC_SHAPE_CREATE
+
+
+
+
+CREATE_NEW_QUADRIC_SHAPE_GROUP \
+  name="upper-left-arm-shape" \
+    add-shape="arm-sphere" \
+    add-shape="upper-arm-cylinder" \
+    \
+    add-shape="left-arm-armor-box" \
+
+CREATE_NEW_QUADRIC_SHAPE_GROUP \
+  name="lower-left-arm-shape" \
+    add-shape="arm-sphere" \
+    add-shape="lower-arm-cylinder" \
+    \
+    add-shape="left-arm-armor-box" \
+
+
+
+CREATE_NEW_QUADRIC_SHAPE_GROUP \
+  name="upper-right-arm-shape" \
+    add-shape="arm-sphere" \
+    add-shape="upper-arm-cylinder" \
+    \
+    add-shape="right-arm-armor-box" \
+
+CREATE_NEW_QUADRIC_SHAPE_GROUP \
+  name="lower-right-arm-shape" \
+    add-shape="arm-sphere" \
+    add-shape="lower-arm-cylinder" \
+    \
+    add-shape="right-arm-armor-box" \
+
+
+
+
+
+START_NEW_QUADRIC_SHAPE name="weapon-handgun-box-barrel"
+QUADRIC_SHAPE_BOX   size="2, 0.75, 0.75"
+QUADRIC_SHAPE_DATA color="64, 64, 64, 255" per-faces-normals="0"
+QUADRIC_SHAPE_TRANSFORMS push-translation="0.75,0,0.5"
+QUADRIC_SHAPE_CREATE
+
+START_NEW_QUADRIC_SHAPE name="weapon-handgun-box-handle"
+QUADRIC_SHAPE_BOX   size="0.75, 0.75, 0.75"
+QUADRIC_SHAPE_DATA color="64, 64, 64, 255" per-faces-normals="0"
+QUADRIC_SHAPE_TRANSFORMS push-translation="0.75,0.0,0.0"
+QUADRIC_SHAPE_CREATE
+
+CREATE_NEW_QUADRIC_SHAPE_GROUP \
+  name="weapon-handgun-shape" \
+      add-shape="weapon-handgun-box-barrel" \
+      add-shape="weapon-handgun-box-handle" \
+
+
+
+
+
+START_NEW_QUADRIC_SHAPE name="weapon-rifle-box-barrel"
+QUADRIC_SHAPE_BOX   size="4, 0.75, 0.75"
+QUADRIC_SHAPE_DATA color="64, 64, 64, 255" per-faces-normals="0"
+QUADRIC_SHAPE_TRANSFORMS push-translation="1.25,0,0.5"
+QUADRIC_SHAPE_CREATE
+
+START_NEW_QUADRIC_SHAPE name="weapon-rifle-box-barrel-side"
+QUADRIC_SHAPE_BOX   size="1, 0.75, 0.25"
+QUADRIC_SHAPE_DATA color="64, 64, 64, 255" per-faces-normals="0"
+QUADRIC_SHAPE_TRANSFORMS push-translation="1.25,-0.5,0.5"
+QUADRIC_SHAPE_CREATE
+
+START_NEW_QUADRIC_SHAPE name="weapon-rifle-box-handle"
+QUADRIC_SHAPE_BOX   size="0.75, 0.75, 0.75"
+QUADRIC_SHAPE_DATA color="64, 64, 64, 255" per-faces-normals="0"
+QUADRIC_SHAPE_TRANSFORMS push-translation="0.75,0.0,0.0"
+QUADRIC_SHAPE_CREATE
+
+CREATE_NEW_QUADRIC_SHAPE_GROUP \
+  name="weapon-rifle-shape" \
+      add-shape="weapon-rifle-box-barrel" \
+      add-shape="weapon-rifle-box-barrel-side" \
+      add-shape="weapon-rifle-box-handle" \
+
+#
+#
+#
+
+START_NEW_SKELETON_MODEL name="model-body-upper"
+
+
+
+NEW_BONE    name="chest"                                    length="1"
+
+NEW_BONE    name="head"            parent="chest"           length="3" position="1,0,6"  rotation="90,   0,0,1"
+
+NEW_BONE    name="left-upper-arm"  parent="chest"           length="3" position="0,2,5"  rotation="90,   0,0,1"
+NEW_BONE    name="left-lower-arm"  parent="left-upper-arm"  length="3" position="3,0,0"
+NEW_BONE    name="left-hand"       parent="left-lower-arm"  length="1" position="3,0,0"
+
+NEW_BONE    name="right-upper-arm" parent="chest"           length="3" position="0,-2,5" rotation="90,   0,0,1"
+NEW_BONE    name="right-lower-arm" parent="right-upper-arm" length="3" position="3,0,0"
+NEW_BONE    name="right-hand"      parent="right-lower-arm" length="1" position="3,0,0"
+
+
+
+ADD_SHAPE_TO_BONE     name="chest"                add-group-shape="chest-shape"
+
+ADD_SHAPE_TO_BONE     name="head"                 add-shape="head-sphere"
+
+ADD_SHAPE_TO_BONE     name="left-upper-arm"       add-group-shape="upper-left-arm-shape"
+ADD_SHAPE_TO_BONE     name="left-lower-arm"       add-group-shape="lower-left-arm-shape"
+#ADD_SHAPE_TO_BONE     name="left-hand"            add-group-shape="weapon-handgun-shape"
+
+ADD_SHAPE_TO_BONE     name="right-upper-arm"      add-group-shape="upper-right-arm-shape"
+ADD_SHAPE_TO_BONE     name="right-lower-arm"      add-group-shape="lower-right-arm-shape"
+#ADD_SHAPE_TO_BONE     name="right-hand"           add-group-shape="weapon-handgun-shape"
+ADD_SHAPE_TO_BONE     name="right-hand"           add-group-shape="weapon-rifle-shape"
+
+
+
+SKELETON_MODEL_CREATE
+
+
+
+
+
+
+START_NEW_ANIMATION   name="anim-chest-idle----"   model-name="model-body-upper"   loop="1"
+
+ANIMATION_NEW_FRAME duration="0.25"
+  ANIMATION_FRAME_BONE    name="chest"     rotation="0, 0,1,0"
+  ANIMATION_FRAME_BONE    name="head"     position="1,0,6"
+  ANIMATION_IK_FRAME_BONE   reverted="1"     parent-name="left-upper-arm"     child-name="left-lower-arm"       target="5,2"    add-rotation="-35, 0,0,1" add-rotation="+45, 1,0,0"
+  ANIMATION_IK_FRAME_BONE   reverted="1"     parent-name="right-upper-arm"    child-name="right-lower-arm"      target="4,1"    add-rotation=" 25, 0,0,1" add-rotation="-35, 1,0,0"
+  ANIMATION_IK_FRAME_FORWARD_AXIS name="left-hand"     forward-axis="1,0,0"   up-axis="0,0,1"   custom-logic="1"
+  ANIMATION_IK_FRAME_FORWARD_AXIS name="right-hand"    forward-axis="1,0,0"   up-axis="0,0,1"   custom-logic="1"
+
+ANIMATION_DUPLICATE_LAST_FRAME
+
+ANIMATION_CREATE
+
+
+
+
+
+
+
+
+
+
+START_NEW_ANIMATION   name="anim-chest-idle"   model-name="model-body-upper"   loop="1"
+
+# resting position
+ANIMATION_NEW_FRAME duration="0.25"
+
+  ANIMATION_FRAME_BONE    name="chest"     rotation="0, 0,1,0"
+  ANIMATION_FRAME_BONE    name="head"     position="1,0,6"
+  ANIMATION_IK_FRAME_BONE   reverted="1"     parent-name="left-upper-arm"     child-name="left-lower-arm"       target="5,2"    add-rotation="-35, 0,0,1" add-rotation="+45, 1,0,0"
+  ANIMATION_IK_FRAME_BONE   reverted="1"     parent-name="right-upper-arm"    child-name="right-lower-arm"      target="4,1"    add-rotation=" 35, 0,0,1" add-rotation="-35, 1,0,0"
+
+  ANIMATION_IK_FRAME_FORWARD_AXIS name="left-hand"     forward-axis="1,0,0" up-axis="0,0,1"  custom-logic="1"
+  ANIMATION_IK_FRAME_FORWARD_AXIS name="right-hand"    forward-axis="1,0,0" up-axis="0,0,1"  custom-logic="1"
+
+ANIMATION_DUPLICATE_LAST_FRAME
+
+# looking up 1/4
+ANIMATION_NEW_FRAME duration="0.15"
+  ANIMATION_FRAME_BONE    name="chest"     rotation="-7.5, 0,1,0"
+  ANIMATION_FRAME_BONE    name="head"     position="1,0,6" rotation="-13.75,  0,1,0"
+  ANIMATION_IK_FRAME_BONE   reverted="1"     parent-name="left-upper-arm"     child-name="left-lower-arm"       target="5,2"    add-rotation="-15, 0,1,0"   add-rotation="-35, 0,0,1" add-rotation="+45, 1,0,0"
+  ANIMATION_IK_FRAME_BONE   reverted="1"     parent-name="right-upper-arm"    child-name="right-lower-arm"      target="4,1"    add-rotation="-15, 0,1,0"   add-rotation=" 35, 0,0,1" add-rotation="-35, 1,0,0"
+
+  #ANIMATION_IK_FRAME_FORWARD_AXIS name="left-hand"     forward-axis="0,0,1"  up-axis="-1,0,0"  custom-logic="1"
+  #ANIMATION_IK_FRAME_FORWARD_AXIS name="right-hand"    forward-axis="0.05,0,1"  up-axis="0.09,0,-0.05"  custom-logic="1"
+
+  ANIMATION_DUPLICATE_LAST_FRAME_BONE  name="left-hand"
+  ANIMATION_DUPLICATE_LAST_FRAME_BONE  name="right-hand"
+
+ANIMATION_DUPLICATE_LAST_FRAME
+
+# looking up 1/2
+ANIMATION_NEW_FRAME duration="0.15"
+  ANIMATION_FRAME_BONE    name="chest"     rotation="-15, 0,1,0"
+  ANIMATION_FRAME_BONE    name="head"     position="1,0,6" rotation="-27.5,  0,1,0"
+  ANIMATION_IK_FRAME_BONE   reverted="1"     parent-name="left-upper-arm"     child-name="left-lower-arm"       target="5,2"    add-rotation="-30, 0,1,0"   add-rotation="-35, 0,0,1" add-rotation="+45, 1,0,0"
+  ANIMATION_IK_FRAME_BONE   reverted="1"     parent-name="right-upper-arm"    child-name="right-lower-arm"      target="4,1"    add-rotation="-30, 0,1,0"   add-rotation=" 35, 0,0,1" add-rotation="-35, 1,0,0"
+
+  #ANIMATION_IK_FRAME_FORWARD_AXIS name="left-hand"     forward-axis="0,0,1"  up-axis="-1,0,0"  custom-logic="1"
+  #ANIMATION_IK_FRAME_FORWARD_AXIS name="right-hand"    forward-axis="0.05,0,1"  up-axis="0.09,0,-0.05"  custom-logic="1"
+
+  ANIMATION_DUPLICATE_LAST_FRAME_BONE  name="left-hand"
+  ANIMATION_DUPLICATE_LAST_FRAME_BONE  name="right-hand"
+
+ANIMATION_DUPLICATE_LAST_FRAME
+
+# looking up 3/4
+ANIMATION_NEW_FRAME duration="0.15"
+  ANIMATION_FRAME_BONE    name="chest"     rotation="-22.5, 0,1,0"
+  ANIMATION_FRAME_BONE    name="head"     position="1,0,6" rotation="-41.25,  0,1,0"
+  ANIMATION_IK_FRAME_BONE   reverted="1"     parent-name="left-upper-arm"     child-name="left-lower-arm"       target="5,2"    add-rotation="-45, 0,1,0"   add-rotation="-35, 0,0,1" add-rotation="+45, 1,0,0"
+  ANIMATION_IK_FRAME_BONE   reverted="1"     parent-name="right-upper-arm"    child-name="right-lower-arm"      target="4,1"    add-rotation="-45, 0,1,0"   add-rotation=" 35, 0,0,1" add-rotation="-35, 1,0,0"
+
+  #ANIMATION_IK_FRAME_FORWARD_AXIS name="left-hand"     forward-axis="0,0,1"  up-axis="-1,0,0"  custom-logic="1"
+  #ANIMATION_IK_FRAME_FORWARD_AXIS name="right-hand"    forward-axis="0.05,0,1"  up-axis="0.09,0,-0.05"  custom-logic="1"
+
+  ANIMATION_DUPLICATE_LAST_FRAME_BONE  name="left-hand"
+  ANIMATION_DUPLICATE_LAST_FRAME_BONE  name="right-hand"
+
+ANIMATION_DUPLICATE_LAST_FRAME
+
+# looking up
+ANIMATION_NEW_FRAME duration="0.25"
+  ANIMATION_FRAME_BONE    name="chest"     rotation="-30, 0,1,0"
+  ANIMATION_FRAME_BONE    name="head"     position="1,0,6" rotation="-55,  0,1,0"
+  ANIMATION_IK_FRAME_BONE   reverted="1"     parent-name="left-upper-arm"     child-name="left-lower-arm"       target="5,2"    add-rotation="-60, 0,1,0"   add-rotation="-35, 0,0,1" add-rotation="+45, 1,0,0"
+  ANIMATION_IK_FRAME_BONE   reverted="1"     parent-name="right-upper-arm"    child-name="right-lower-arm"      target="4,1"    add-rotation="-60, 0,1,0"   add-rotation=" 35, 0,0,1" add-rotation="-35, 1,0,0"
+
+  #ANIMATION_IK_FRAME_FORWARD_AXIS name="left-hand"     forward-axis="0,0,1"  up-axis="-1,0,0"  custom-logic="1"
+  #ANIMATION_IK_FRAME_FORWARD_AXIS name="right-hand"    forward-axis="0.05,0,1"  up-axis="0.09,0,-0.05"  custom-logic="1"
+
+  ANIMATION_DUPLICATE_LAST_FRAME_BONE  name="left-hand"
+  ANIMATION_DUPLICATE_LAST_FRAME_BONE  name="right-hand"
+
+ANIMATION_DUPLICATE_LAST_FRAME
+
+# resting position
+ANIMATION_NEW_FRAME duration="0.25"
+  ANIMATION_FRAME_BONE    name="chest"     rotation="0, 0,1,0"
+  ANIMATION_FRAME_BONE    name="head"     position="1,0,6"
+  ANIMATION_IK_FRAME_BONE   reverted="1"     parent-name="left-upper-arm"     child-name="left-lower-arm"       target="5,2"    add-rotation="-35, 0,0,1" add-rotation="+45, 1,0,0"
+  ANIMATION_IK_FRAME_BONE   reverted="1"     parent-name="right-upper-arm"    child-name="right-lower-arm"      target="4,1"    add-rotation=" 35, 0,0,1" add-rotation="-35, 1,0,0"
+
+  ANIMATION_IK_FRAME_FORWARD_AXIS name="left-hand"     forward-axis="1,0,0" up-axis="0,0,1"  custom-logic="1"
+  ANIMATION_IK_FRAME_FORWARD_AXIS name="right-hand"    forward-axis="1,0,0" up-axis="0,0,1"  custom-logic="1"
+
+ANIMATION_DUPLICATE_LAST_FRAME
+
+# looking down 1/4
+ANIMATION_NEW_FRAME duration="0.15"
+  ANIMATION_FRAME_BONE    name="chest"     rotation="12.5, 0,1,0"
+  ANIMATION_FRAME_BONE    name="head"     position="1,0,6" rotation="11.25,  0,1,0"
+  ANIMATION_IK_FRAME_BONE   reverted="1"     parent-name="left-upper-arm"     child-name="left-lower-arm"       target="5,2"    add-rotation="+10, 0,1,0"   add-rotation="-35, 0,0,1" add-rotation="+45, 1,0,0"
+  ANIMATION_IK_FRAME_BONE   reverted="1"     parent-name="right-upper-arm"    child-name="right-lower-arm"      target="4,1"    add-rotation="+10, 0,1,0"   add-rotation=" 35, 0,0,1" add-rotation="-35, 1,0,0"
+
+  #ANIMATION_IK_FRAME_FORWARD_AXIS name="left-hand"     forward-axis="0,0,-1"  up-axis="+1,0,0"    custom-logic="1"
+  #ANIMATION_IK_FRAME_FORWARD_AXIS name="right-hand"    forward-axis="0,0,-1"  up-axis="+1,0,0"    custom-logic="1"
+
+  ANIMATION_DUPLICATE_LAST_FRAME_BONE  name="left-hand"
+  ANIMATION_DUPLICATE_LAST_FRAME_BONE  name="right-hand"
+
+ANIMATION_DUPLICATE_LAST_FRAME
+
+# looking down 1/2
+ANIMATION_NEW_FRAME duration="0.15"
+  ANIMATION_FRAME_BONE    name="chest"     rotation="25, 0,1,0"
+  ANIMATION_FRAME_BONE    name="head"     position="1,0,6" rotation="22.5,  0,1,0"
+  ANIMATION_IK_FRAME_BONE   reverted="1"     parent-name="left-upper-arm"     child-name="left-lower-arm"       target="5,2"    add-rotation="+20, 0,1,0"   add-rotation="-35, 0,0,1" add-rotation="+45, 1,0,0"
+  ANIMATION_IK_FRAME_BONE   reverted="1"     parent-name="right-upper-arm"    child-name="right-lower-arm"      target="4,1"    add-rotation="+20, 0,1,0"   add-rotation=" 35, 0,0,1" add-rotation="-35, 1,0,0"
+
+  #ANIMATION_IK_FRAME_FORWARD_AXIS name="left-hand"     forward-axis="0,0,-1"  up-axis="+1,0,0"    custom-logic="1"
+  #ANIMATION_IK_FRAME_FORWARD_AXIS name="right-hand"    forward-axis="0,0,-1"  up-axis="+1,0,0"    custom-logic="1"
+
+  ANIMATION_DUPLICATE_LAST_FRAME_BONE  name="left-hand"
+  ANIMATION_DUPLICATE_LAST_FRAME_BONE  name="right-hand"
+
+ANIMATION_DUPLICATE_LAST_FRAME
+
+# looking down 3/4
+ANIMATION_NEW_FRAME duration="0.15"
+  ANIMATION_FRAME_BONE    name="chest"     rotation="37.5, 0,1,0"
+  ANIMATION_FRAME_BONE    name="head"     position="1,0,6" rotation="33.75,  0,1,0"
+  ANIMATION_IK_FRAME_BONE   reverted="1"     parent-name="left-upper-arm"     child-name="left-lower-arm"       target="5,2"    add-rotation="+30, 0,1,0"   add-rotation="-35, 0,0,1" add-rotation="+45, 1,0,0"
+  ANIMATION_IK_FRAME_BONE   reverted="1"     parent-name="right-upper-arm"    child-name="right-lower-arm"      target="4,1"    add-rotation="+30, 0,1,0"   add-rotation=" 35, 0,0,1" add-rotation="-35, 1,0,0"
+
+  #ANIMATION_IK_FRAME_FORWARD_AXIS name="left-hand"     forward-axis="0,0,-1"  up-axis="+1,0,0"    custom-logic="1"
+  #ANIMATION_IK_FRAME_FORWARD_AXIS name="right-hand"    forward-axis="0,0,-1"  up-axis="+1,0,0"    custom-logic="1"
+
+  ANIMATION_DUPLICATE_LAST_FRAME_BONE  name="left-hand"
+  ANIMATION_DUPLICATE_LAST_FRAME_BONE  name="right-hand"
+
+ANIMATION_DUPLICATE_LAST_FRAME
+
+# looking down
+ANIMATION_NEW_FRAME duration="0.25"
+  ANIMATION_FRAME_BONE    name="chest"     rotation="50, 0,1,0"
+  ANIMATION_FRAME_BONE    name="head"     position="1,0,6" rotation="45,  0,1,0"
+  ANIMATION_IK_FRAME_BONE   reverted="1"     parent-name="left-upper-arm"     child-name="left-lower-arm"       target="5,2"    add-rotation="+40, 0,1,0"   add-rotation="-35, 0,0,1" add-rotation="+45, 1,0,0"
+  ANIMATION_IK_FRAME_BONE   reverted="1"     parent-name="right-upper-arm"    child-name="right-lower-arm"      target="4,1"    add-rotation="+40, 0,1,0"   add-rotation=" 35, 0,0,1" add-rotation="-35, 1,0,0"
+
+  #ANIMATION_IK_FRAME_FORWARD_AXIS name="left-hand"     forward-axis="0,0,-1"  up-axis="+1,0,0"    custom-logic="1"
+  #ANIMATION_IK_FRAME_FORWARD_AXIS name="right-hand"    forward-axis="0,0,-1"  up-axis="+1,0,0"    custom-logic="1"
+
+  ANIMATION_DUPLICATE_LAST_FRAME_BONE  name="left-hand"
+  ANIMATION_DUPLICATE_LAST_FRAME_BONE  name="right-hand"
+
+ANIMATION_DUPLICATE_LAST_FRAME
+
+ANIMATION_CREATE
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+START_NEW_ANIMATION   name="anim-chest-look-up"   model-name="model-body-upper"   loop="0"
+
+# resting position
+ANIMATION_NEW_FRAME duration="0.25"
+
+  ANIMATION_FRAME_BONE    name="chest"     rotation="0, 0,1,0"
+  ANIMATION_FRAME_BONE    name="head"     position="1,0,6"
+  ANIMATION_IK_FRAME_BONE   reverted="1"     parent-name="left-upper-arm"     child-name="left-lower-arm"       target="5,2"    add-rotation="-35, 0,0,1" add-rotation="+45, 1,0,0"
+  ANIMATION_IK_FRAME_BONE   reverted="1"     parent-name="right-upper-arm"    child-name="right-lower-arm"      target="4,1"    add-rotation=" 35, 0,0,1" add-rotation="-35, 1,0,0"
+
+  ANIMATION_IK_FRAME_FORWARD_AXIS name="left-hand"     forward-axis="1,0,0" up-axis="0,0,1"  custom-logic="1"
+  ANIMATION_IK_FRAME_FORWARD_AXIS name="right-hand"    forward-axis="1,0,0" up-axis="0,0,1"  custom-logic="1"
+
+#ANIMATION_DUPLICATE_LAST_FRAME
+
+# looking up 1/4
+ANIMATION_NEW_FRAME duration="0.25"
+  ANIMATION_FRAME_BONE    name="chest"     rotation="-7.5, 0,1,0"
+  ANIMATION_FRAME_BONE    name="head"     position="1,0,6" rotation="-13.75,  0,1,0"
+  ANIMATION_IK_FRAME_BONE   reverted="1"     parent-name="left-upper-arm"     child-name="left-lower-arm"       target="5,2"    add-rotation="-15, 0,1,0"   add-rotation="-35, 0,0,1" add-rotation="+45, 1,0,0"
+  ANIMATION_IK_FRAME_BONE   reverted="1"     parent-name="right-upper-arm"    child-name="right-lower-arm"      target="4,1"    add-rotation="-15, 0,1,0"   add-rotation=" 35, 0,0,1" add-rotation="-35, 1,0,0"
+
+  #ANIMATION_IK_FRAME_FORWARD_AXIS name="left-hand"     forward-axis="0,0,1"  up-axis="-1,0,0"  custom-logic="1"
+  #ANIMATION_IK_FRAME_FORWARD_AXIS name="right-hand"    forward-axis="0.05,0,1"  up-axis="0.09,0,-0.05"  custom-logic="1"
+
+  ANIMATION_DUPLICATE_LAST_FRAME_BONE  name="left-hand"
+  ANIMATION_DUPLICATE_LAST_FRAME_BONE  name="right-hand"
+
+# looking up 1/2
+ANIMATION_NEW_FRAME duration="0.25"
+  ANIMATION_FRAME_BONE    name="chest"     rotation="-15, 0,1,0"
+  ANIMATION_FRAME_BONE    name="head"     position="1,0,6" rotation="-27.5,  0,1,0"
+  ANIMATION_IK_FRAME_BONE   reverted="1"     parent-name="left-upper-arm"     child-name="left-lower-arm"       target="5,2"    add-rotation="-30, 0,1,0"   add-rotation="-35, 0,0,1" add-rotation="+45, 1,0,0"
+  ANIMATION_IK_FRAME_BONE   reverted="1"     parent-name="right-upper-arm"    child-name="right-lower-arm"      target="4,1"    add-rotation="-30, 0,1,0"   add-rotation=" 35, 0,0,1" add-rotation="-35, 1,0,0"
+
+  #ANIMATION_IK_FRAME_FORWARD_AXIS name="left-hand"     forward-axis="0,0,1"  up-axis="-1,0,0"  custom-logic="1"
+  #ANIMATION_IK_FRAME_FORWARD_AXIS name="right-hand"    forward-axis="0.05,0,1"  up-axis="0.09,0,-0.05"  custom-logic="1"
+
+  ANIMATION_DUPLICATE_LAST_FRAME_BONE  name="left-hand"
+  ANIMATION_DUPLICATE_LAST_FRAME_BONE  name="right-hand"
+
+# looking up 3/4
+ANIMATION_NEW_FRAME duration="0.25"
+  ANIMATION_FRAME_BONE    name="chest"     rotation="-22.5, 0,1,0"
+  ANIMATION_FRAME_BONE    name="head"     position="1,0,6" rotation="-41.25,  0,1,0"
+  ANIMATION_IK_FRAME_BONE   reverted="1"     parent-name="left-upper-arm"     child-name="left-lower-arm"       target="5,2"    add-rotation="-45, 0,1,0"   add-rotation="-35, 0,0,1" add-rotation="+45, 1,0,0"
+  ANIMATION_IK_FRAME_BONE   reverted="1"     parent-name="right-upper-arm"    child-name="right-lower-arm"      target="4,1"    add-rotation="-45, 0,1,0"   add-rotation=" 35, 0,0,1" add-rotation="-35, 1,0,0"
+
+  #ANIMATION_IK_FRAME_FORWARD_AXIS name="left-hand"     forward-axis="0,0,1"  up-axis="-1,0,0"  custom-logic="1"
+  #ANIMATION_IK_FRAME_FORWARD_AXIS name="right-hand"    forward-axis="0.05,0,1"  up-axis="0.09,0,-0.05"  custom-logic="1"
+
+  ANIMATION_DUPLICATE_LAST_FRAME_BONE  name="left-hand"
+  ANIMATION_DUPLICATE_LAST_FRAME_BONE  name="right-hand"
+
+# looking up
+ANIMATION_NEW_FRAME duration="0.25"
+#ANIMATION_NEW_FRAME
+  ANIMATION_FRAME_BONE    name="chest"     rotation="-30, 0,1,0"
+  ANIMATION_FRAME_BONE    name="head"     position="1,0,6" rotation="-55,  0,1,0"
+  ANIMATION_IK_FRAME_BONE   reverted="1"     parent-name="left-upper-arm"     child-name="left-lower-arm"       target="5,2"    add-rotation="-60, 0,1,0"   add-rotation="-35, 0,0,1" add-rotation="+45, 1,0,0"
+  ANIMATION_IK_FRAME_BONE   reverted="1"     parent-name="right-upper-arm"    child-name="right-lower-arm"      target="4,1"    add-rotation="-60, 0,1,0"   add-rotation=" 35, 0,0,1" add-rotation="-35, 1,0,0"
+
+  #ANIMATION_IK_FRAME_FORWARD_AXIS name="left-hand"     forward-axis="0,0,1"  up-axis="-1,0,0"  custom-logic="1"
+  #ANIMATION_IK_FRAME_FORWARD_AXIS name="right-hand"    forward-axis="0.05,0,1"  up-axis="0.09,0,-0.05"  custom-logic="1"
+
+  ANIMATION_DUPLICATE_LAST_FRAME_BONE  name="left-hand"
+  ANIMATION_DUPLICATE_LAST_FRAME_BONE  name="right-hand"
+
+# looking up
+ANIMATION_NEW_FRAME
+  ANIMATION_FRAME_BONE    name="chest"     rotation="-30, 0,1,0"
+  ANIMATION_FRAME_BONE    name="head"     position="1,0,6" rotation="-55,  0,1,0"
+  ANIMATION_IK_FRAME_BONE   reverted="1"     parent-name="left-upper-arm"     child-name="left-lower-arm"       target="5,2"    add-rotation="-60, 0,1,0"   add-rotation="-35, 0,0,1" add-rotation="+45, 1,0,0"
+  ANIMATION_IK_FRAME_BONE   reverted="1"     parent-name="right-upper-arm"    child-name="right-lower-arm"      target="4,1"    add-rotation="-60, 0,1,0"   add-rotation=" 35, 0,0,1" add-rotation="-35, 1,0,0"
+
+  #ANIMATION_IK_FRAME_FORWARD_AXIS name="left-hand"     forward-axis="0,0,1"  up-axis="-1,0,0"  custom-logic="1"
+  #ANIMATION_IK_FRAME_FORWARD_AXIS name="right-hand"    forward-axis="0.05,0,1"  up-axis="0.09,0,-0.05"  custom-logic="1"
+
+  ANIMATION_DUPLICATE_LAST_FRAME_BONE  name="left-hand"
+  ANIMATION_DUPLICATE_LAST_FRAME_BONE  name="right-hand"
+
+ANIMATION_CREATE
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+START_NEW_ANIMATION   name="anim-chest-look-down"   model-name="model-body-upper"   loop="0"
+
+# resting position
+ANIMATION_NEW_FRAME duration="0.25"
+  ANIMATION_FRAME_BONE    name="chest"     rotation="0, 0,1,0"
+  ANIMATION_FRAME_BONE    name="head"     position="1,0,6"
+  ANIMATION_IK_FRAME_BONE   reverted="1"     parent-name="left-upper-arm"     child-name="left-lower-arm"       target="5,2"    add-rotation="-35, 0,0,1" add-rotation="+45, 1,0,0"
+  ANIMATION_IK_FRAME_BONE   reverted="1"     parent-name="right-upper-arm"    child-name="right-lower-arm"      target="4,1"    add-rotation=" 35, 0,0,1" add-rotation="-35, 1,0,0"
+
+  ANIMATION_IK_FRAME_FORWARD_AXIS name="left-hand"     forward-axis="1,0,0" up-axis="0,0,1"  custom-logic="1"
+  ANIMATION_IK_FRAME_FORWARD_AXIS name="right-hand"    forward-axis="1,0,0" up-axis="0,0,1"  custom-logic="1"
+
+# looking down 1/4
+ANIMATION_NEW_FRAME duration="0.25"
+  ANIMATION_FRAME_BONE    name="chest"     rotation="12.5, 0,1,0"
+  ANIMATION_FRAME_BONE    name="head"     position="1,0,6" rotation="11.25,  0,1,0"
+  ANIMATION_IK_FRAME_BONE   reverted="1"     parent-name="left-upper-arm"     child-name="left-lower-arm"       target="5,2"    add-rotation="+10, 0,1,0"   add-rotation="-35, 0,0,1" add-rotation="+45, 1,0,0"
+  ANIMATION_IK_FRAME_BONE   reverted="1"     parent-name="right-upper-arm"    child-name="right-lower-arm"      target="4,1"    add-rotation="+10, 0,1,0"   add-rotation=" 35, 0,0,1" add-rotation="-35, 1,0,0"
+
+  #ANIMATION_IK_FRAME_FORWARD_AXIS name="left-hand"     forward-axis="0,0,-1"  up-axis="+1,0,0"    custom-logic="1"
+  #ANIMATION_IK_FRAME_FORWARD_AXIS name="right-hand"    forward-axis="0,0,-1"  up-axis="+1,0,0"    custom-logic="1"
+
+  ANIMATION_DUPLICATE_LAST_FRAME_BONE  name="left-hand"
+  ANIMATION_DUPLICATE_LAST_FRAME_BONE  name="right-hand"
+
+# looking down 1/2
+ANIMATION_NEW_FRAME duration="0.25"
+  ANIMATION_FRAME_BONE    name="chest"     rotation="25, 0,1,0"
+  ANIMATION_FRAME_BONE    name="head"     position="1,0,6" rotation="22.5,  0,1,0"
+  ANIMATION_IK_FRAME_BONE   reverted="1"     parent-name="left-upper-arm"     child-name="left-lower-arm"       target="5,2"    add-rotation="+20, 0,1,0"   add-rotation="-35, 0,0,1" add-rotation="+45, 1,0,0"
+  ANIMATION_IK_FRAME_BONE   reverted="1"     parent-name="right-upper-arm"    child-name="right-lower-arm"      target="4,1"    add-rotation="+20, 0,1,0"   add-rotation=" 35, 0,0,1" add-rotation="-35, 1,0,0"
+
+  #ANIMATION_IK_FRAME_FORWARD_AXIS name="left-hand"     forward-axis="0,0,-1"  up-axis="+1,0,0"    custom-logic="1"
+  #ANIMATION_IK_FRAME_FORWARD_AXIS name="right-hand"    forward-axis="0,0,-1"  up-axis="+1,0,0"    custom-logic="1"
+
+  ANIMATION_DUPLICATE_LAST_FRAME_BONE  name="left-hand"
+  ANIMATION_DUPLICATE_LAST_FRAME_BONE  name="right-hand"
+
+# looking down 3/4
+ANIMATION_NEW_FRAME duration="0.25"
+  ANIMATION_FRAME_BONE    name="chest"     rotation="37.5, 0,1,0"
+  ANIMATION_FRAME_BONE    name="head"     position="1,0,6" rotation="33.75,  0,1,0"
+  ANIMATION_IK_FRAME_BONE   reverted="1"     parent-name="left-upper-arm"     child-name="left-lower-arm"       target="5,2"    add-rotation="+30, 0,1,0"   add-rotation="-35, 0,0,1" add-rotation="+45, 1,0,0"
+  ANIMATION_IK_FRAME_BONE   reverted="1"     parent-name="right-upper-arm"    child-name="right-lower-arm"      target="4,1"    add-rotation="+30, 0,1,0"   add-rotation=" 35, 0,0,1" add-rotation="-35, 1,0,0"
+
+  #ANIMATION_IK_FRAME_FORWARD_AXIS name="left-hand"     forward-axis="0,0,-1"  up-axis="+1,0,0"    custom-logic="1"
+  #ANIMATION_IK_FRAME_FORWARD_AXIS name="right-hand"    forward-axis="0,0,-1"  up-axis="+1,0,0"    custom-logic="1"
+
+  ANIMATION_DUPLICATE_LAST_FRAME_BONE  name="left-hand"
+  ANIMATION_DUPLICATE_LAST_FRAME_BONE  name="right-hand"
+
+# looking down
+ANIMATION_NEW_FRAME
+  ANIMATION_FRAME_BONE    name="chest"     rotation="50, 0,1,0"
+  ANIMATION_FRAME_BONE    name="head"     position="1,0,6" rotation="45,  0,1,0"
+  ANIMATION_IK_FRAME_BONE   reverted="1"     parent-name="left-upper-arm"     child-name="left-lower-arm"       target="5,2"    add-rotation="+40, 0,1,0"   add-rotation="-35, 0,0,1" add-rotation="+45, 1,0,0"
+  ANIMATION_IK_FRAME_BONE   reverted="1"     parent-name="right-upper-arm"    child-name="right-lower-arm"      target="4,1"    add-rotation="+40, 0,1,0"   add-rotation=" 35, 0,0,1" add-rotation="-35, 1,0,0"
+
+  #ANIMATION_IK_FRAME_FORWARD_AXIS name="left-hand"     forward-axis="0,0,-1"  up-axis="+1,0,0"    custom-logic="1"
+  #ANIMATION_IK_FRAME_FORWARD_AXIS name="right-hand"    forward-axis="0,0,-1"  up-axis="+1,0,0"    custom-logic="1"
+
+  ANIMATION_DUPLICATE_LAST_FRAME_BONE  name="left-hand"
+  ANIMATION_DUPLICATE_LAST_FRAME_BONE  name="right-hand"
+
+ANIMATION_CREATE
+
+
+
+
+
+#!/bin/bash
+
+#
+###
+### MARK: SKELETON MODEL
+###
+#
+
+
+#
+# skeleton(s)
+#
+
+new-skeleton name="test"
+  set-skeleton-transform translate="0,0,8.5"
+
+# UPPER BODY
+
+  add-root-bone name="upper-chest-bone"
+
+    add-box-shape         size="1.4,3,2"
+    set-shape-transform   translate="0.2,0,0"
+    set-shape-color       color="1, 0.5, 0.5" per-faces-normals="1"
+
+    add-box-shape         size="1.0,1.0,1.0"
+    set-shape-transform   translate="0.2,-2.0,0.5" rotate-y="45"
+    set-shape-color       color="1, 0.5, 0.5" per-faces-normals="1"
+
+    add-box-shape         size="1.0,1.0,1.0"
+    set-shape-transform   translate="0.2,2.0,0.5" rotate-y="45"
+    set-shape-color       color="1, 0.5, 0.5" per-faces-normals="1"
+
+# UPPER BODY (HEAD)
+
+    add-bone name="neck" parent-name="upper-chest-bone"
+      set-bone-transform    translate="0.2,0,1.0"
+      add-box-shape         size="0.8,0.7,0.7"
+      # set-shape-transform   translate="0,0,0.2" scale="1,0.8,0.8"
+      set-shape-transform   translate="0,0,0.2"
+      set-shape-color       color="1, 0.6, 0.3" per-faces-normals="1"
+
+      add-bone name="head" parent-name="neck"
+        set-bone-transform   translate="0.2,0,0.5"
+        add-box-shape       size="1.3,1.0,1.0"
+        # set-shape-transform   translate="0,0,0.55" scale="1,1,1"
+        set-shape-transform   translate="0,0,0.55"
+        set-shape-color     color="1.0, 0.5, 0.25" per-faces-normals="1"
+s
+# UPPER BODY (ARMS)
+
+    add-bone name="left-arm-0" parent-name="upper-chest-bone"
+      set-bone-transform   translate="0,2,0.5"
+
+#      add-box-shape         size="1.1,1.1,1.1"
+#      set-shape-transform   translate="0,0,0" rotate-y="45"
+#      set-shape-color       color="1, 0.5, 1" per-faces-normals="1"
+
+      add-box-shape         size="1,2,1"
+      set-shape-transform   translate="0,1,0"
+      set-shape-color       color="1, 0.5, 1" per-faces-normals="1"
+
+      add-bone name="left-arm-1" parent-name="left-arm-0"
+        set-bone-transform   translate="0,2.0,0"
+        add-box-shape         size="0.8,2.0,0.8"
+        set-shape-transform   translate="0,1,0"
+        set-shape-color       color="0.8, 0.4, 0.8" per-faces-normals="1"
+
+        add-bone name="left-hand" parent-name="left-arm-1"
+          set-bone-transform   translate="0,2,0"
+          add-box-shape         size="0.7,1.0,0.3"
+          set-shape-transform   translate="0,0.5,0"
+          set-shape-color       color="1,1,0" per-faces-normals="1"
+
+
+    add-bone name="right-arm-0" parent-name="upper-chest-bone"
+      set-bone-transform   translate="0,-2,0.5"
+
+#      add-box-shape         size="1.1,1.1,1.1"
+#      set-shape-transform   translate="0,0,0" rotate-y="45"
+#      set-shape-color       color="1, 0.5, 1" per-faces-normals="1"
+
+      add-box-shape         size="1,2,1"
+      set-shape-transform   translate="0,-1,0"
+      set-shape-color       color="1, 0.5, 1" per-faces-normals="1"
+
+      add-bone name="right-arm-1" parent-name="right-arm-0"
+        set-bone-transform   translate="0,-2,0"
+        add-box-shape         size="0.8,2.0,0.8"
+        set-shape-transform   translate="0,-1,0"
+        set-shape-color       color="0.8, 0.4, 0.8" per-faces-normals="1"
+
+        add-bone name="right-hand" parent-name="right-arm-1"
+          set-bone-transform   translate="0,-2,0"
+          add-box-shape         size="0.7,1.0,0.3"
+          set-shape-transform   translate="0,-0.5,0"
+          set-shape-color       color="1,1,0" per-faces-normals="1"
+
+# SWORD
+
+          add-bone name="sword" parent-name="right-hand"
+            set-bone-transform   translate="0,-0.5,-0.25"
+
+            # handle
+            add-box-shape         size="1.0,0.6,0.3"
+            set-shape-transform   translate="0.1,0,0"
+            set-shape-color       color="1,0.5,0.3" per-faces-normals="1"
+
+            # hilt
+            add-box-shape         size="0.2,1.0,0.5"
+            set-shape-transform   translate="0.6,0,0"
+            set-shape-color       color="0.6,0.6,0.6" per-faces-normals="1"
+
+            # blade
+
+            # add-box-shape         size="6.0,0.7,0.2"
+            # set-shape-transform   translate="3.6,0,0"
+            add-cylinder-shape    quality="4" radius-top="0.4" radius-bottom="0.1" height="6" closed-top="1" closed-bottom="1"
+            set-shape-transform   translate="3.6,0,0" rotate-y="-90" scale="0.5,1,1"
+            # set-shape-transform   translate="3.6,0,0" scale="0.5,1,1"
+
+            set-shape-color       color="1,1,1" per-faces-normals="1"
+
+            # blade trail emitter
+
+            add-trail-emitter-shape   trail-id="1" pos0="0.5,0,0" pos1="6.5,0,0"
+            # set-shape-transform       translate="3.6,0,0" rotate-y="-90"
+            set-shape-color           color="1,1,1"
+
+# LOWER BODY
+
+    add-bone name="lower-chest-bone" parent-name="upper-chest-bone"
+      set-bone-transform   translate="0,0,-1"
+      add-box-shape         size="1,1.8,1.5"
+      set-shape-transform   translate="0,0,-0.75"
+      set-shape-color       color="0.5, 1, 0.5" per-faces-normals="1"
+
+      add-bone name="hip-joint" parent-name="lower-chest-bone"
+        set-bone-transform   translate="0,0,-1.5"
+        add-box-shape         size="1,2.5,1"
+        set-shape-transform   translate="0,0,-0.5" rotate-y="45"
+        set-shape-color       color="1, 1, 0" per-faces-normals="1"
+
+# LOWER BODY (LEGS)
+
+        add-bone name="left-leg-0" parent-name="hip-joint"
+          set-bone-transform   translate="0,1,-0.5"
+          add-box-shape         size="1,1,2.5"
+          # add-cylinder-shape    quality="8" radius-top="0.6" radius-bottom="0.6" height="2.5" closed-top="1" closed-bottom="1"
+          set-shape-transform   translate="0,0,-1.25"
+          set-shape-color       color="0.5, 0.5, 1" per-faces-normals="0"
+
+          # add-sphere-shape      quality="1" radius="0.6"
+          # set-shape-transform   translate="0,0,-2.5"
+          # set-shape-color       color="0.5, 0.5, 1" per-faces-normals="0"
+
+          add-bone name="left-leg-1" parent-name="left-leg-0"
+            set-bone-transform   translate="0,0.0,-2.5"
+            add-box-shape         size="0.8,0.8,2.5"
+            # add-cylinder-shape    quality="8" radius-top="0.6" radius-bottom="0.6" height="2.5" closed-top="1" closed-bottom="1"
+            set-shape-transform   translate="0,0,-1.25"
+            set-shape-color       color="0.5, 1.0, 1" per-faces-normals="0"
+
+            add-bone name="left-foot" parent-name="left-leg-1"
+              set-bone-transform   translate="0,0.0,-2.5"
+              add-box-shape         size="1.5,0.8,0.7"
+              set-shape-transform   translate="0.4,0,-0.4"
+              set-shape-color       color="1,1,0" per-faces-normals="1"
+
+        add-bone name="right-leg-0" parent-name="hip-joint"
+          set-bone-transform   translate="0,-1,-0.5"
+          add-box-shape         size="1,1,2.5"
+          set-shape-transform   translate="0,0,-1.25"
+          set-shape-color       color="0.5, 0.5, 1" per-faces-normals="1"
+
+          add-bone name="right-leg-1" parent-name="right-leg-0"
+            set-bone-transform   translate="0,0.0,-2.5"
+            add-box-shape         size="0.8,0.8,2.5"
+            set-shape-transform   translate="0,0,-1.25"
+            set-shape-color       color="0.5, 1.0, 1" per-faces-normals="1"
+
+            add-bone name="right-foot" parent-name="right-leg-1"
+              set-bone-transform   translate="0,0.0,-2.5"
+              add-box-shape         size="1.5,0.8,0.7"
+              set-shape-transform   translate="0.4,0,-0.4"
+              set-shape-color       color="1,1,0" per-faces-normals="1"
+
+
+
+# add-sphere-shape      quality="0" radius="1"
+# add-box-shape         size="1,2,1"
+# add-cylinder-shape    quality="16" radius-top="1" radius-bottom="1" height="1" closed-top="1" closed-bottom="1"
+
+# set-shape-transform   translate="0,1,0" rotate-x="10" rotate-y="20" rotate-z="30" scale="1,1,2"
+# set-shape-color       color="0, 0.5, 1" per-faces-normals="1"
+
+
+
+#
+###
+### MARK: ANIMATIONS
+###
+#
+
+
+#
+# animation(s)
+#
+
+new-animation name="idle" model-name="test" loop="1"
+
+# MARK: T-POSE
+
+  # T pose frame
+  add-new-anim-keyframe name="T-pose-0" duration="1.0"
+    set-anim-frame-transform  bone-name="upper-chest-bone"
+    set-anim-frame-transform  bone-name="neck"
+    set-anim-frame-transform  bone-name="head"
+    set-anim-frame-transform  bone-name="left-arm-0"
+    set-anim-frame-transform  bone-name="left-arm-1"
+    set-anim-frame-transform  bone-name="left-hand"
+    set-anim-frame-transform  bone-name="right-arm-0"
+    set-anim-frame-transform  bone-name="right-arm-1"
+    set-anim-frame-transform  bone-name="right-hand"
+    set-anim-frame-transform  bone-name="lower-chest-bone"
+    set-anim-frame-transform  bone-name="hip-joint"
+    set-anim-frame-transform  bone-name="left-leg-0"
+    set-anim-frame-transform  bone-name="left-leg-1"
+    set-anim-frame-transform  bone-name="left-foot"
+    set-anim-frame-transform  bone-name="right-leg-0"
+    set-anim-frame-transform  bone-name="right-leg-1"
+    set-anim-frame-transform  bone-name="right-foot"
+
+    # set-anim-frame-transform  bone-name="sword"
+
+  copy-and-add-new-anim-keyframe name="T-pose-1" source="T-pose-0" duration="0.3"
+
+# MARK: IDLE (1)
+
+  # idle pose frame
+  add-new-anim-keyframe name="idle-0" duration="0.5"
+    set-anim-frame-transform  bone-name="upper-chest-bone"   rotate-z="30"
+    set-anim-frame-transform  bone-name="neck"               rotate-z="-15" rotate-y="5"
+    set-anim-frame-transform  bone-name="head"               rotate-z="-15" rotate-y="5"
+    set-anim-frame-transform  bone-name="left-arm-0"         rotate-x="-90" rotate-z="-50" rotate-y="50"
+    set-anim-frame-transform  bone-name="left-arm-1"         rotate-z="-50"
+    set-anim-frame-transform  bone-name="left-hand"          rotate-x="0"
+    set-anim-frame-transform  bone-name="right-arm-0"        rotate-x="90" rotate-z="50" rotate-y="50"
+    set-anim-frame-transform  bone-name="right-arm-1"        rotate-z="50"
+    set-anim-frame-transform  bone-name="right-hand"         rotate-y="-30"
+    set-anim-frame-transform  bone-name="lower-chest-bone"   rotate-x="0"
+    set-anim-frame-transform  bone-name="hip-joint"          rotate-x="0"
+    # set-anim-frame-transform  bone-name="left-leg-0"         rotate-y="-20" rotate-z="30" rotate-x="10"
+    # set-anim-frame-transform  bone-name="left-leg-1"         rotate-y="20"
+    #set-anim-frame-transform  bone-name="left-foot"          rotate-z="30"
+    # set-anim-frame-transform  bone-name="right-leg-0"        rotate-y="-20" rotate-x="-10"
+    # set-anim-frame-transform  bone-name="right-leg-1"        rotate-y="20"
+    #set-anim-frame-transform  bone-name="right-foot"         rotate-z="-30" rotate-y="5"
+
+#    set-ik-frame-transform    bone0-name="left-arm-0"  bone1-name="left-arm-1"  length0="2.0"  length1="2.0"  relative-target="2.5,2.0,-0.5"  joint-index="0"  relative-rotate-x="-90" relative-rotate-y="0" debug-color="0.5,1.0,0.5"
+
+    set-ik-frame-transform bone0-name="left-leg-0"  bone1-name="left-leg-1"  length0="2.5"  length1="2.5"  relative-target="-1.0,1.85,-7.5"  joint-index="1"  relative-rotate-x="0" debug-color="1.0,0.5,0.5"
+    set-ik-frame-transform bone0-name="right-leg-0" bone1-name="right-leg-1" length0="2.5"  length1="2.5"  relative-target="2.0,-1.0,-7.5"  joint-index="1"  relative-rotate-x="0" debug-color="0.5,0.5,1.0"
+
+    set-anim-frame-transform  bone-name="sword"               rotate-y="0"
+
+  copy-and-add-new-anim-keyframe name="idle-1" source="idle-0" duration="0.5"
+
+# MARK: H-SLASH
+
+  # horizontal-slash preparation frame
+  add-new-anim-keyframe name="up-h-slash-0" duration="0.25"
+
+    enable-trail trail-id="1"
+
+    set-anim-frame-transform  bone-name="upper-chest-bone"   rotate-z="60" rotate-y="30" translate="0.5,0,0"
+    set-anim-frame-transform  bone-name="neck"               rotate-z="-25" rotate-y="-10" rotate-x="10"
+    set-anim-frame-transform  bone-name="head"               rotate-z="-25" rotate-y="-10" rotate-x="10"
+    set-anim-frame-transform  bone-name="left-arm-0"         rotate-x="0" rotate-z="-110" rotate-y="50"
+    set-anim-frame-transform  bone-name="left-arm-1"         rotate-z="-50"
+    set-anim-frame-transform  bone-name="left-hand"          rotate-x="0"
+    set-anim-frame-transform  bone-name="right-arm-0"        rotate-x="10" rotate-z="110" rotate-y="-10"
+    set-anim-frame-transform  bone-name="right-arm-1"        rotate-z="50"
+    set-anim-frame-transform  bone-name="right-hand"         rotate-y="-30"
+
+    set-anim-frame-transform  bone-name="lower-chest-bone"   rotate-y="-30"
+    set-anim-frame-transform  bone-name="hip-joint"          rotate-z="-20"
+    # set-anim-frame-transform  bone-name="left-leg-0"         rotate-y="-20" rotate-z="30" rotate-x="10"
+    # set-anim-frame-transform  bone-name="left-leg-1"         rotate-y="20"
+    #set-anim-frame-transform  bone-name="left-foot"          rotate-z="30"
+    # set-anim-frame-transform  bone-name="right-leg-0"        rotate-y="-20" rotate-x="-10"
+    # set-anim-frame-transform  bone-name="right-leg-1"        rotate-y="20"
+    #set-anim-frame-transform  bone-name="right-foot"         rotate-z="-30" rotate-y="5"
+
+    set-anim-frame-transform  bone-name="sword"               rotate-y="0"
+    # set-anim-frame-transform  bone-name="sword"               rotate-y="0" enable-bone-trail="1"
+
+#    set-ik-frame-transform    bone0-name="left-arm-0"  bone1-name="left-arm-1"  length0="2.0"  length1="2.0"  relative-target="0.5,4.0,-0.5"  joint-index="0"  relative-rotate-x="-90" relative-rotate-y="0" debug-color="0.5,1.0,0.5"
+
+    set-ik-frame-transform bone0-name="left-leg-0"  bone1-name="left-leg-1"  length0="2.5"  length1="2.5"  relative-target="-1.0,1.85,-7.5"  joint-index="1"  relative-rotate-x="0" debug-color="1.0,0.5,0.5"
+    set-ik-frame-transform bone0-name="right-leg-0" bone1-name="right-leg-1" length0="2.5"  length1="2.5"  relative-target="2.0,-1.0,-7.5"  joint-index="1"  relative-rotate-x="0" debug-color="0.5,0.5,1.0"
+
+
+  # actual horizontal-slash
+  add-new-anim-keyframe name="up-h-slash-1" duration="0.25"
+
+    set-anim-frame-transform  bone-name="upper-chest-bone"   rotate-z="0"
+    set-anim-frame-transform  bone-name="neck"               rotate-z="0" rotate-y="0"
+    set-anim-frame-transform  bone-name="head"               rotate-z="0" rotate-y="0"
+    set-anim-frame-transform  bone-name="left-arm-0"         rotate-x="-10" rotate-z="-10" rotate-y="10"
+    set-anim-frame-transform  bone-name="left-arm-1"         rotate-z="-50"
+    set-anim-frame-transform  bone-name="left-hand"          rotate-x="0"
+    set-anim-frame-transform  bone-name="right-arm-0"        rotate-x="-10" rotate-z="50" rotate-y="0"
+    set-anim-frame-transform  bone-name="right-arm-1"        rotate-z="0"
+    set-anim-frame-transform  bone-name="right-hand"         rotate-z="-70"
+
+    set-anim-frame-transform  bone-name="lower-chest-bone"   rotate-x="0"
+    set-anim-frame-transform  bone-name="hip-joint"          rotate-z="30"
+    # set-anim-frame-transform  bone-name="left-leg-0"         rotate-y="-20" rotate-z="30" rotate-x="10"
+    # set-anim-frame-transform  bone-name="left-leg-1"         rotate-y="20"
+    #set-anim-frame-transform  bone-name="left-foot"          rotate-z="30"
+    # set-anim-frame-transform  bone-name="right-leg-0"        rotate-y="-20" rotate-x="-10"
+    # set-anim-frame-transform  bone-name="right-leg-1"        rotate-y="20"
+    #set-anim-frame-transform  bone-name="right-foot"         rotate-z="-30" rotate-y="5"
+
+    set-anim-frame-transform  bone-name="sword"               rotate-y="0"
+
+#    set-ik-frame-transform    bone0-name="left-arm-0"  bone1-name="left-arm-1"  length0="2.0"  length1="2.0"  relative-target="1.5,3.5,-0.5"  joint-index="0"  relative-rotate-x="-90" relative-rotate-y="0" debug-color="0.5,1.0,0.5"
+
+    set-ik-frame-transform bone0-name="left-leg-0"  bone1-name="left-leg-1"  length0="2.5"  length1="2.5"  relative-target="-1.0,1.85,-7.5"  joint-index="1"  relative-rotate-x="0" debug-color="1.0,0.5,0.5"
+    set-ik-frame-transform bone0-name="right-leg-0" bone1-name="right-leg-1" length0="2.5"  length1="2.5"  relative-target="2.0,-1.0,-7.5"  joint-index="1"  relative-rotate-x="0" debug-color="0.5,0.5,1.0"
+
+# MARK: IDLE (2)
+
+  copy-and-add-new-anim-keyframe name="idle-1" source="idle-0" duration="0.5"
+  copy-and-add-new-anim-keyframe name="idle-1" source="idle-0" duration="0.1"
+
+# MARK: V-SLASH (TODO)
+
+  # v-slash preparation frame
+  add-new-anim-keyframe name="v-slash-0" duration="0.25"
+
+    enable-trail trail-id="1"
+
+    set-anim-frame-transform  bone-name="upper-chest-bone"   rotate-z="0" rotate-y="-30" translate="-0.5,0,0"
+    set-anim-frame-transform  bone-name="neck"               rotate-z="0" rotate-y="15"
+    set-anim-frame-transform  bone-name="head"               rotate-z="0" rotate-y="15"
+
+    set-anim-frame-transform  bone-name="left-arm-0"         rotate-x="-90" rotate-z="-90" rotate-y="50"
+    set-anim-frame-transform  bone-name="left-arm-1"         rotate-z="-50"
+    set-anim-frame-transform  bone-name="left-hand"          rotate-x="0"
+
+    set-anim-frame-transform  bone-name="right-arm-0"        rotate-x="90" rotate-z="90" rotate-y="50"
+    set-anim-frame-transform  bone-name="right-arm-1"        rotate-z="50"
+    set-anim-frame-transform  bone-name="right-hand"         rotate-y="-30"
+
+    set-anim-frame-transform  bone-name="lower-chest-bone"   rotate-z="0" rotate-y="30"
+    set-anim-frame-transform  bone-name="hip-joint"          rotate-z="30"
+
+    # set-anim-frame-transform  bone-name="left-leg-0"         rotate-y="-20" rotate-z="30" rotate-x="10"
+    # set-anim-frame-transform  bone-name="left-leg-1"         rotate-y="20"
+    #set-anim-frame-transform  bone-name="left-foot"          rotate-z="30"
+    # set-anim-frame-transform  bone-name="right-leg-0"        rotate-y="-20" rotate-x="-10"
+    # set-anim-frame-transform  bone-name="right-leg-1"        rotate-y="20"
+    #set-anim-frame-transform  bone-name="right-foot"         rotate-z="-30" rotate-y="5"
+
+    set-anim-frame-transform  bone-name="sword"               rotate-y="0"
+
+##    set-ik-frame-transform    bone0-name="left-arm-0"  bone1-name="left-arm-1"  length0="2.0"  length1="2.0"  relative-target="0.5,4.0,-0.5"  joint-index="0"  relative-rotate-x="-90" relative-rotate-y="0" debug-color="0.5,1.0,0.5"
+##    set-ik-frame-transform    bone0-name="left-arm-0"  bone1-name="left-arm-1"  length0="2.0"  length1="2.0"  relative-target="2.5,2.0,-1.5"  joint-index="0"  relative-rotate-x="-90" relative-rotate-y="0" debug-color="0.5,1.0,0.5"
+    # set-ik-frame-transform    bone0-name="left-arm-0"  bone1-name="left-arm-1"  length0="2.0"  length1="2.0"  relative-target="0.5,4.0,-0.5"  joint-index="0"  relative-rotate-x="-90" relative-rotate-y="0" debug-color="0.5,1.0,0.5"
+#    set-ik-frame-transform    bone0-name="left-arm-0"  bone1-name="left-arm-1"  length0="2.0"  length1="2.0"  relative-target="0.5,1.0,2.5"  joint-index="0"  relative-rotate-x="-90" relative-rotate-y="0" debug-color="0.5,1.0,0.5"
+
+    set-ik-frame-transform bone0-name="left-leg-0"  bone1-name="left-leg-1"  length0="2.5"  length1="2.5"  relative-target="-1.0,1.85,-7.5"  joint-index="1"  relative-rotate-x="0" debug-color="1.0,0.5,0.5"
+    set-ik-frame-transform bone0-name="right-leg-0" bone1-name="right-leg-1" length0="2.5"  length1="2.5"  relative-target="2.0,-1.0,-7.5"  joint-index="1"  relative-rotate-x="0" debug-color="0.5,0.5,1.0"
+
+  # actual v-slash frame
+  add-new-anim-keyframe name="v-slash-1" duration="0.25"
+    set-anim-frame-transform  bone-name="upper-chest-bone"   rotate-z="0" rotate-y="40" translate="0.8,0,-1"
+    set-anim-frame-transform  bone-name="neck"               rotate-z="0" rotate-y="-15"
+    set-anim-frame-transform  bone-name="head"               rotate-z="0" rotate-y="-15"
+
+    set-anim-frame-transform  bone-name="left-arm-0"         rotate-x="-90" rotate-z="-20" rotate-y="50"
+    set-anim-frame-transform  bone-name="left-arm-1"         rotate-z="-50"
+    set-anim-frame-transform  bone-name="left-hand"          rotate-x="0"
+
+    set-anim-frame-transform  bone-name="right-arm-0"        rotate-x="90" rotate-z="20" rotate-y="50"
+    set-anim-frame-transform  bone-name="right-arm-1"        rotate-z="50"
+    set-anim-frame-transform  bone-name="right-hand"         rotate-y="-60"
+
+    set-anim-frame-transform  bone-name="lower-chest-bone"   rotate-z="0" rotate-y="-20"
+    set-anim-frame-transform  bone-name="hip-joint"          rotate-z="30" rotate-y="-20"
+
+    # set-anim-frame-transform  bone-name="left-leg-0"         rotate-y="-60" rotate-z="20" rotate-x="20"
+    # set-anim-frame-transform  bone-name="left-leg-1"         rotate-y="80"
+    #set-anim-frame-transform  bone-name="left-foot"          rotate-z="25" rotate-y="-25"
+    # set-anim-frame-transform  bone-name="right-leg-0"        rotate-y="-60" rotate-x="-10"
+    # set-anim-frame-transform  bone-name="right-leg-1"        rotate-y="80"
+    #set-anim-frame-transform  bone-name="right-foot"         rotate-z="-30" rotate-y="-15"
+
+    set-anim-frame-transform  bone-name="sword"               rotate-z="-30"
+
+##    set-ik-frame-transform    bone0-name="left-arm-0"  bone1-name="left-arm-1"  length0="2.0"  length1="2.0"  relative-target="2.0,4.0,-0.5"  joint-index="0"  relative-rotate-x="-90" relative-rotate-y="0" debug-color="0.5,1.0,0.5"
+##    set-ik-frame-transform    bone0-name="left-arm-0"  bone1-name="left-arm-1"  length0="2.0"  length1="2.0"  relative-target="2.5,2.0,-2.5"  joint-index="0"  relative-rotate-x="-90" relative-rotate-y="0" debug-color="0.5,1.0,0.5"
+#    set-ik-frame-transform    bone0-name="left-arm-0"  bone1-name="left-arm-1"  length0="2.0"  length1="2.0"  relative-target="2.0,0.5,-2.0"  joint-index="0"  relative-rotate-x="-90" relative-rotate-y="0" debug-color="0.5,1.0,0.5"
+
+    set-ik-frame-transform bone0-name="left-leg-0"  bone1-name="left-leg-1"  length0="2.5"  length1="2.5"  relative-target="-1.0,1.85,-7.5"  joint-index="1"  relative-rotate-x="0" debug-color="1.0,0.5,0.5"
+    set-ik-frame-transform bone0-name="right-leg-0" bone1-name="right-leg-1" length0="2.5"  length1="2.5"  relative-target="2.0,-1.0,-7.5"  joint-index="1"  relative-rotate-x="0" debug-color="0.5,0.5,1.0"
+
+
+# MARK: IDLE (3)
+
+  copy-and-add-new-anim-keyframe name="idle-1" source="idle-0" duration="0.5"
+  copy-and-add-new-anim-keyframe name="idle-1" source="idle-0" duration="0.25"
+
+# MARK: WALK (1)
+
+  # right foot forward
+  add-new-anim-keyframe name="walk-0" duration="0.125"
+    set-anim-frame-transform  bone-name="upper-chest-bone"   rotate-y="20" translate="0,0,0"
+    set-anim-frame-transform  bone-name="neck"               rotate-z="0" rotate-y="10"
+    set-anim-frame-transform  bone-name="head"               rotate-z="0" rotate-y="-15"
+    set-anim-frame-transform  bone-name="left-arm-0"         rotate-x="-90" rotate-z="-50" rotate-y="50"
+    set-anim-frame-transform  bone-name="left-arm-1"         rotate-z="-50"
+    set-anim-frame-transform  bone-name="left-hand"          rotate-x="0"
+    set-anim-frame-transform  bone-name="right-arm-0"        rotate-x="90" rotate-z="50" rotate-y="50"
+    set-anim-frame-transform  bone-name="right-arm-1"        rotate-z="50"
+    set-anim-frame-transform  bone-name="right-hand"         rotate-y="-10"
+    set-anim-frame-transform  bone-name="lower-chest-bone"   rotate-y="-20"
+    set-anim-frame-transform  bone-name="hip-joint"          rotate-y="0"
+    # set-anim-frame-transform  bone-name="left-leg-0"         rotate-y="-20" rotate-z="30" rotate-x="10"
+    # set-anim-frame-transform  bone-name="left-leg-1"         rotate-y="20"
+    #set-anim-frame-transform  bone-name="left-foot"          rotate-z="30"
+    # set-anim-frame-transform  bone-name="right-leg-0"        rotate-y="-20" rotate-x="-10"
+    # set-anim-frame-transform  bone-name="right-leg-1"        rotate-y="20"
+    #set-anim-frame-transform  bone-name="right-foot"         rotate-z="-30" rotate-y="5"
+
+    set-anim-frame-transform  bone-name="sword"               rotate-y="0"
+
+#    set-ik-frame-transform    bone0-name="left-arm-0"  bone1-name="left-arm-1"  length0="2.0"  length1="2.0"  relative-target="2.5,2.0,-0.5"  joint-index="0"  relative-rotate-x="-90" relative-rotate-y="0" debug-color="0.5,1.0,0.5"
+
+    set-ik-frame-transform bone0-name="left-leg-0"  bone1-name="left-leg-1"  length0="2.5"  length1="2.5"  relative-target="-2.0,1.0,-7.0"  joint-index="0" debug-color="1.0,0.5,0.5" relative-rotate-z="180"
+    set-ik-frame-transform bone0-name="right-leg-0" bone1-name="right-leg-1" length0="2.5"  length1="2.5"  relative-target="2.0,-1.0,-7.0"  joint-index="1" debug-color="0.5,0.5,1.0" relative-rotate-y="0"
+
+  # middle, left foot up
+  add-new-anim-keyframe name="walk-1" duration="0.125"
+    set-anim-frame-transform  bone-name="upper-chest-bone"   rotate-y="20" translate="0,0,-0.5"
+    set-anim-frame-transform  bone-name="neck"               rotate-z="0" rotate-y="10"
+    set-anim-frame-transform  bone-name="head"               rotate-z="0" rotate-y="-15"
+    set-anim-frame-transform  bone-name="left-arm-0"         rotate-x="-90" rotate-z="-50" rotate-y="50"
+    set-anim-frame-transform  bone-name="left-arm-1"         rotate-z="-50"
+    set-anim-frame-transform  bone-name="left-hand"          rotate-x="0"
+    set-anim-frame-transform  bone-name="right-arm-0"        rotate-x="90" rotate-z="50" rotate-y="50"
+    set-anim-frame-transform  bone-name="right-arm-1"        rotate-z="50"
+    set-anim-frame-transform  bone-name="right-hand"         rotate-y="-10"
+    set-anim-frame-transform  bone-name="lower-chest-bone"   rotate-y="-20"
+    set-anim-frame-transform  bone-name="hip-joint"          rotate-y="0"
+    # set-anim-frame-transform  bone-name="left-leg-0"         rotate-y="-20" rotate-z="30" rotate-x="10"
+    # set-anim-frame-transform  bone-name="left-leg-1"         rotate-y="20"
+    #set-anim-frame-transform  bone-name="left-foot"          rotate-z="30"
+    # set-anim-frame-transform  bone-name="right-leg-0"        rotate-y="-20" rotate-x="-10"
+    # set-anim-frame-transform  bone-name="right-leg-1"        rotate-y="20"
+    #set-anim-frame-transform  bone-name="right-foot"         rotate-z="-30" rotate-y="5"
+
+    set-anim-frame-transform  bone-name="sword"               rotate-y="0"
+
+#    set-ik-frame-transform    bone0-name="left-arm-0"  bone1-name="left-arm-1"  length0="2.0"  length1="2.0"  relative-target="2.5,2.0,-0.5"  joint-index="0"  relative-rotate-x="-90" relative-rotate-y="0" debug-color="0.5,1.0,0.5"
+
+    set-ik-frame-transform bone0-name="left-leg-0"  bone1-name="left-leg-1"  length0="2.5"  length1="2.5"  relative-target="0.0,1.0,-5.0"  joint-index="1" debug-color="1.0,0.5,0.5" relative-rotate-y="0"
+    set-ik-frame-transform bone0-name="right-leg-0" bone1-name="right-leg-1" length0="2.5"  length1="2.5"  relative-target="0.0,-1.0,-6.5"  joint-index="1" debug-color="0.5,0.5,1.0" relative-rotate-z="0"
+
+  # left foot forward
+  add-new-anim-keyframe name="walk-2" duration="0.125"
+    set-anim-frame-transform  bone-name="upper-chest-bone"   rotate-y="20"
+    set-anim-frame-transform  bone-name="neck"               rotate-z="0" rotate-y="10"
+    set-anim-frame-transform  bone-name="head"               rotate-z="0" rotate-y="-15"
+    set-anim-frame-transform  bone-name="left-arm-0"         rotate-x="-90" rotate-z="-50" rotate-y="50"
+    set-anim-frame-transform  bone-name="left-arm-1"         rotate-z="-50"
+    set-anim-frame-transform  bone-name="left-hand"          rotate-x="0"
+    set-anim-frame-transform  bone-name="right-arm-0"        rotate-x="90" rotate-z="50" rotate-y="50"
+    set-anim-frame-transform  bone-name="right-arm-1"        rotate-z="50"
+    set-anim-frame-transform  bone-name="right-hand"         rotate-y="-10"
+    set-anim-frame-transform  bone-name="lower-chest-bone"   rotate-y="-20"
+    set-anim-frame-transform  bone-name="hip-joint"          rotate-y="0"
+    # set-anim-frame-transform  bone-name="left-leg-0"         rotate-y="-20" rotate-z="30" rotate-x="10"
+    # set-anim-frame-transform  bone-name="left-leg-1"         rotate-y="20"
+    #set-anim-frame-transform  bone-name="left-foot"          rotate-z="30"
+    # set-anim-frame-transform  bone-name="right-leg-0"        rotate-y="-20" rotate-x="-10"
+    # set-anim-frame-transform  bone-name="right-leg-1"        rotate-y="20"
+    #set-anim-frame-transform  bone-name="right-foot"         rotate-z="-30" rotate-y="5"
+
+    set-anim-frame-transform  bone-name="sword"               rotate-y="0"
+
+#    set-ik-frame-transform    bone0-name="left-arm-0"  bone1-name="left-arm-1"  length0="2.0"  length1="2.0"  relative-target="2.5,2.0,-0.5"  joint-index="0"  relative-rotate-x="-90" relative-rotate-y="0" debug-color="0.5,1.0,0.5"
+
+    set-ik-frame-transform bone0-name="left-leg-0"  bone1-name="left-leg-1"  length0="2.5"  length1="2.5"  relative-target="2.0,1.0,-7.0"  joint-index="1" debug-color="1.0,0.5,0.5" relative-rotate-z="0"
+    set-ik-frame-transform bone0-name="right-leg-0" bone1-name="right-leg-1" length0="2.5"  length1="2.5"  relative-target="-2.0,-1.0,-7.0"  joint-index="0" debug-color="0.5,0.5,1.0" relative-rotate-z="180"
+
+  # middle, right foot up
+  add-new-anim-keyframe name="walk-3" duration="0.125"
+    set-anim-frame-transform  bone-name="upper-chest-bone"   rotate-y="20" translate="0,0,-0.5"
+    set-anim-frame-transform  bone-name="neck"               rotate-z="0" rotate-y="10"
+    set-anim-frame-transform  bone-name="head"               rotate-z="0" rotate-y="-15"
+    set-anim-frame-transform  bone-name="left-arm-0"         rotate-x="-90" rotate-z="-50" rotate-y="50"
+    set-anim-frame-transform  bone-name="left-arm-1"         rotate-z="-50"
+    set-anim-frame-transform  bone-name="left-hand"          rotate-x="0"
+    set-anim-frame-transform  bone-name="right-arm-0"        rotate-x="90" rotate-z="50" rotate-y="50"
+    set-anim-frame-transform  bone-name="right-arm-1"        rotate-z="50"
+    set-anim-frame-transform  bone-name="right-hand"         rotate-y="-10"
+    set-anim-frame-transform  bone-name="lower-chest-bone"   rotate-y="-20"
+    set-anim-frame-transform  bone-name="hip-joint"          rotate-y="0"
+    # set-anim-frame-transform  bone-name="left-leg-0"         rotate-y="-20" rotate-z="30" rotate-x="10"
+    # set-anim-frame-transform  bone-name="left-leg-1"         rotate-y="20"
+    #set-anim-frame-transform  bone-name="left-foot"          rotate-z="30"
+    # set-anim-frame-transform  bone-name="right-leg-0"        rotate-y="-20" rotate-x="-10"
+    # set-anim-frame-transform  bone-name="right-leg-1"        rotate-y="20"
+    #set-anim-frame-transform  bone-name="right-foot"         rotate-z="-30" rotate-y="5"
+
+    set-anim-frame-transform  bone-name="sword"               rotate-y="0"
+
+#    set-ik-frame-transform    bone0-name="left-arm-0"  bone1-name="left-arm-1"  length0="2.0"  length1="2.0"  relative-target="2.5,2.0,-0.5"  joint-index="0"  relative-rotate-x="-90" relative-rotate-y="0" debug-color="0.5,1.0,0.5"
+
+    set-ik-frame-transform bone0-name="left-leg-0"  bone1-name="left-leg-1"  length0="2.5"  length1="2.5"  relative-target="0.0,1.0,-6.5"  joint-index="1" debug-color="1.0,0.5,0.5" relative-rotate-z="0"
+    set-ik-frame-transform bone0-name="right-leg-0" bone1-name="right-leg-1" length0="2.5"  length1="2.5"  relative-target="0.0,-1.0,-5.0"  joint-index="1" debug-color="0.5,0.5,1.0" relative-rotate-y="0"
+
+# MARK: WALK (2)
+
+  copy-and-add-new-anim-keyframe name="walk-0-2" source="walk-0" duration="0.125"
+  copy-and-add-new-anim-keyframe name="walk-1-2" source="walk-1" duration="0.125"
+  copy-and-add-new-anim-keyframe name="walk-2-2" source="walk-2" duration="0.125"
+  copy-and-add-new-anim-keyframe name="walk-3-2" source="walk-3" duration="0.125"
+
+# MARK: WALK (3)
+
+  copy-and-add-new-anim-keyframe name="walk-0-2" source="walk-0" duration="0.125"
+  copy-and-add-new-anim-keyframe name="walk-1-2" source="walk-1" duration="0.125"
+  copy-and-add-new-anim-keyframe name="walk-2-2" source="walk-2" duration="0.125"
+  copy-and-add-new-anim-keyframe name="walk-3-2" source="walk-3" duration="0.125"
+
+# MARK: WALK (DEBUG STOP)
+
+  copy-and-add-new-anim-keyframe name="walk-0-2" source="walk-0" duration="0.125"
+
+# MARK: IDLE (4)
+
+  copy-and-add-new-anim-keyframe name="idle-1" source="idle-0" duration="0.5"
+  copy-and-add-new-anim-keyframe name="idle-1" source="idle-0" duration="0.1"
+#version 300 es
+
+precision lowp float;
+
+uniform float u_lightEnabled;
+
+in vec3 v_color;
+in vec3 v_worldSpaceNormal;
+
+layout(location = 0) out vec4 out_color;
+layout(location = 1) out vec4 out_normal;
+
+void main()
+{
+  out_color = vec4(v_color, 1.0);
+  out_normal = vec4(v_worldSpaceNormal * 0.5 + 0.5, u_lightEnabled);
+}
+#version 300 es
+
+precision highp float;
+
+uniform mat4 u_composedMatrix;
+
+in vec3 a_position;
+in vec3 a_color;
+in vec3 a_normal;
+
+out vec3 v_color;
+out vec3 v_worldSpaceNormal;
+
+void main()
+{
+  gl_Position = u_composedMatrix * vec4(a_position, 1);
+  v_color = a_color;
+  v_worldSpaceNormal = a_normal;
+}
+#version 300 es
+
+precision lowp float;
+// precision highp float;
+
+uniform sampler2D u_colorTexture;
+uniform sampler2D u_normalTexture;
+
+// uniform sampler2D u_paletteTexture;
+// uniform int u_paletteCount;
+
+//
+//
+//
+
+in vec3 frag_pos;
+in vec2 frag_uv;
+in mat3 v_tbnMatrix;
+
+//
+//
+//
+
+layout(location = 0) out vec4 out_color;
+layout(location = 1) out vec4 out_position;
+layout(location = 2) out vec4 out_normal;
+
+//
+//
+//
+
+// vec3 getNormalZ(vec2 inNormal)
+// {
+//   // we know that the normal has a magnitude of 1, therefore if we know x and y we can calculate z
+//   inNormal *= 2.0;
+//   inNormal -= 1.0;
+
+//   float newZ = sqrt(1.0 - (inNormal.x * inNormal.x) - (inNormal.y * inNormal.y));
+
+//   vec3 result = vec3(-inNormal.x, -inNormal.y, newZ);
+//   return normalize(result);
+// }
+
+void main()
+{
+
+  vec4 inColor4 = texture(u_colorTexture, frag_uv);
+
+  // int colorIndex = min(int(floor(inColor4.a * 15.0)), u_paletteCount);
+
+  // if (colorIndex == 0)
+  if (inColor4.a < 0.01)
+  {
+    discard;
+  }
+  else
+  {
+    vec4 inNormal4 = texture(u_normalTexture, frag_uv);
+    vec3 ts_normal = inNormal4.rgb * 2.0f - 1.0;
+
+    // vec4 rawColor = texelFetch(u_paletteTexture, ivec2(colorIndex - 1, 0), 0);
+
+    // vec3 ts_normal = getNormalZ(inColor4.xy);
+    // vec3 ts_normal = texelFetch(u_normalTexture, ivec2(colorIndex - 1, 0), 0);;
+    // vec3 ts_normal = inColor4.rgb * 2.0f - 1.0;
+    // ts_normal.x = -ts_normal.x;
+    // ts_normal.y = -ts_normal.y;
+
+
+    // out_color = vec4(rawColor.xyz, 1.0);
+    // out_color = rawColor;
+    // out_color = inColor4;
+    out_color = vec4(inColor4.xyz, 1.0);
+    out_position = vec4(frag_pos, 1.0);
+    // out_normal = vec4((v_tbnMatrix * ts_normal) * 0.5 + 0.5, 1.0);
+    // out_normal = vec4((v_tbnMatrix * ts_normal) * 0.5 + 0.5, 0.5 + rawColor.a * 0.5);
+    out_normal = vec4((v_tbnMatrix * ts_normal) * 0.5 + 0.5, 0.5 + inNormal4.a * 0.5);
+
+
+
+    // { // depth
+
+    //   float rawDepthVal = inColor4.z;
+    //   float animDepthVal = rawDepthVal * 2.0 - 1.0; // [-1..1]
+
+    //   // gl_FragDepth = gl_FragCoord.z + animDepthVal * v_halfScale * 0.001; // TODO
+    //   gl_FragDepth = gl_FragCoord.z + animDepthVal * 1.0 * 0.001; // TODO
+
+    // } // depth
+
+
+  }
+}
+
+
+#version 300 es
+
+precision highp float;
+
+//
+//
+//
+
+uniform mat4 u_projectionMatrix;
+uniform mat4 u_viewMatrix;
+
+//
+//
+//
+
+in vec3  a_vertexPosition;
+in vec2  a_vertexTextCoord;
+in vec3  a_vertexTangent;
+in vec3  a_vertexBiTangent;
+in vec3  a_vertexNormal;
+
+//
+//
+//
+
+out vec3 frag_pos;
+out vec2 frag_uv;
+out mat3 v_tbnMatrix;
+
+//
+//
+//
+
+vec4 quat_from_axis_angle(vec3 axis, float angle)
+{
+  vec4 qr;
+  float half_angle = (angle * 0.5);
+  qr.x = axis.x * sin(half_angle);
+  qr.y = axis.y * sin(half_angle);
+  qr.z = axis.z * sin(half_angle);
+  qr.w = cos(half_angle);
+  return qr;
+}
+
+vec3 apply_quat_to_vec3(vec3 position, vec4 q)
+{
+  vec3 v = position.xyz;
+  return v + 2.0 * cross(q.xyz, cross(q.xyz, v) + q.w * v);
+}
+
+//
+//
+//
+
+const vec3 k_verticalAxis = vec3(0.0, 0.0, 1.0);
+
+void main()
+{
+	gl_Position = u_projectionMatrix * u_viewMatrix * vec4(a_vertexPosition, 1.0);
+
+  frag_pos = a_vertexPosition;
+
+  frag_uv = a_vertexTextCoord;
+
+	//
+	// light part
+	//
+
+  mat3 normalMat3 = mat3(u_viewMatrix);
+
+	vec3 T = normalMat3 * a_vertexTangent;
+	vec3 B = normalMat3 * a_vertexBiTangent;
+	vec3 N = normalMat3 * a_vertexNormal;
+  mat3 TBN_matrix = transpose(mat3(T, B, N));
+
+  v_tbnMatrix = inverse(TBN_matrix);
+}
+
+#version 300 es
+
+precision lowp float;
+
+// uniform vec3 u_lightPos;
+
+flat in vec4 v_color;
+in vec3 v_worldSpacePosition;
+in vec3 v_worldSpaceNormal;
+flat in float v_lightMode;
+
+// out vec4 o_fragColor;
+
+layout(location = 0) out vec4 out_color;
+layout(location = 1) out vec4 out_position;
+layout(location = 2) out vec4 out_normal;
+
+
+// vec4 applyLighting2(vec3 lightPos, vec4 currentColor, vec3 normal, vec3 worldPos, float ambiantCoef)
+// {
+//   normal = normalize(normal);
+//   vec3 lightDir = normalize(lightPos - worldPos);
+
+//   float diffuseCoef = max(dot(lightDir, normal.xyz), 0.0);
+
+//   // lighting output
+
+//   vec3 ambiant_color = currentColor.xyz * ambiantCoef;
+//   vec3 diffuse_color = currentColor.xyz * diffuseCoef;
+
+//   return vec4(ambiant_color + diffuse_color, currentColor.a);
+// }
+
+// // vec4 applyLighting(vec4 currentColor, vec3 normal, vec3 worldPos, float ambiantCoef)
+// // {
+// //   return applyLighting2(vec3(0.0), currentColor, normal, worldPos, ambiantCoef);
+// // }
+
+void main(void)
+{
+  // o_fragColor = mix(v_color, applyLighting2(u_lightPos, v_color, v_worldSpaceNormal, v_worldSpacePosition, 0.1), v_lightMode);
+
+  out_color = v_color;
+  out_position = vec4(v_worldSpacePosition, 1.0);
+  out_normal = vec4(v_worldSpaceNormal * 0.5 + 0.5, v_lightMode);
+  // out_normal = vec4(v_worldSpaceNormal * 0.5 + 0.5, v_lightMode * 1.0 / invAlpha);
+
+  // float invAlpha = max(0.0, 1.0 - v_color.a);
+  // invAlpha = invAlpha == 0.0 ? 1.0 : invAlpha * 0.5;
+
+  // out_color = v_color;
+  // out_position = vec4(v_worldSpacePosition, 1.0);
+  // out_normal = vec4(v_worldSpaceNormal * 0.5 + 0.5, v_lightMode * 1.0 / invAlpha);
+}
+#version 300 es
+
+precision highp float;
+
+uniform mat4 u_composedMatrix;
+
+in vec3 a_vertexPosition;
+in vec3 a_vertexNormal;
+in vec4 a_vertexColor;
+
+in vec3 a_offsetPosition;
+in vec4 a_offsetOrientation; // quaternion
+in vec3 a_offsetScale;
+in vec4 a_offsetColor;
+in float a_offsetLight;
+
+flat out vec4 v_color;
+out vec3 v_worldSpacePosition;
+out vec3 v_worldSpaceNormal;
+flat out float v_lightMode;
+
+vec3 apply_quat_to_vec3(vec3 position, vec4 q)
+{
+  vec3 v = position.xyz;
+  return v + 2.0 * cross(q.xyz, cross(q.xyz, v) + q.w * v);
+}
+
+void main(void)
+{
+	vec3 worldSpacePosition = a_offsetPosition + apply_quat_to_vec3(a_vertexPosition * a_offsetScale, a_offsetOrientation);
+	vec3 worldSpaceNormal = apply_quat_to_vec3(a_vertexNormal, a_offsetOrientation);
+
+	gl_Position = u_composedMatrix * vec4(worldSpacePosition, 1.0);
+
+	float hasLight = (a_vertexColor.a > 0.25 && a_vertexColor.a < 0.75) ? 0.0 : 1.0;
+
+	// v_color = a_vertexColor * a_offsetColor;
+	v_color = mix(vec4(a_vertexColor.rgb, 1.0), a_offsetColor, a_vertexColor.a);
+	v_worldSpacePosition = worldSpacePosition;
+	v_worldSpaceNormal = worldSpaceNormal;
+	v_lightMode = a_offsetLight * hasLight;
+}
+
+
+
+#version 300 es
+
+precision lowp float;
+
+in vec3 v_color;
+in vec3 v_worldSpacePosition;
+
+// out vec4 o_fragColor;
+
+layout(location = 0) out vec4 out_color;
+layout(location = 1) out vec4 out_position;
+layout(location = 2) out vec4 out_normal;
+
+void main()
+{
+  // o_fragColor = vec4(v_color, 1.0);
+
+  out_color = vec4(v_color, 1.0);
+  out_position = vec4(v_worldSpacePosition, 1.0);
+  out_normal = vec4(0.0, 0.0, 0.0, 0.0);
+}
+#version 300 es
+
+precision highp float;
+
+uniform mat4 u_composedMatrix;
+
+in vec3 a_position;
+in vec3 a_color;
+
+out vec3 v_color;
+out vec3 v_worldSpacePosition;
+
+void main()
+{
+  gl_Position = u_composedMatrix * vec4(a_position, 1);
+  v_color = a_color;
+  v_worldSpacePosition = a_position;
+}
+#version 300 es
+
+precision lowp float;
+
+uniform sampler2D u_positionTexture;
+uniform sampler2D u_normalTexture;
+
+uniform vec2 u_resolution;
+
+flat in vec3 v_lightPos;
+flat in vec3 v_lightColor;
+flat in float v_lightRadius;
+
+out vec4 out_color;
+
+//
+//
+//
+
+float applyLighting(vec3 inWorldPos, vec3 inWorldNormal)
+{
+  // vec3 preLightDirDiff = inWorldPos - v_lightPos;
+  vec3 preLightDirDiff = v_lightPos - inWorldPos;
+  float magnitude = length(preLightDirDiff);
+  if (magnitude == 0.0 || magnitude > v_lightRadius) {
+    return 0.0;
+  }
+  vec3 lightDir = preLightDirDiff / magnitude; // normalize
+
+  //
+
+  float distanceCoef = 1.0 - (v_lightRadius * 1.0) / magnitude; // [1..0]
+  // float distanceCoef = max(-1.0, 1.0 - (v_lightRadius * 1.1) / magnitude); // [1..0]
+
+  return max(0.0, -dot(lightDir, inWorldNormal) * distanceCoef);
+}
+
+//
+//
+//
+
+void main(void)
+{
+  vec2 uv = vec2(gl_FragCoord.x / u_resolution.x, gl_FragCoord.y / u_resolution.y);
+
+  vec4 tmpNormal = texture(u_normalTexture, uv);
+
+  if (
+    // all light disabled
+    tmpNormal.w < 0.5 ||
+    // out of depth range
+    gl_FragCoord.z == 1.0
+  ) {
+    discard;
+  }
+
+  vec3 tmpPosition = texture(u_positionTexture, uv).xyz;
+
+  float lightIntensity = applyLighting(tmpPosition, tmpNormal.xyz * 2.0 - 1.0);
+
+  // this let the graphic pipeline keep the brightest light
+  gl_FragDepth = lightIntensity;
+
+  out_color = vec4(v_lightColor, lightIntensity);
+}
+
+#version 300 es
+
+precision highp float;
+
+uniform mat4 u_composedMatrix;
+
+in vec3  a_vertex_sphereVertex;
+
+in vec3  a_offset_lightPosition;
+in vec3  a_offset_lightColor;
+in float a_offset_lightRadius;
+
+flat out vec3 v_lightPos;
+flat out vec3 v_lightColor;
+flat out float v_lightRadius;
+
+void main(void)
+{
+  vec3 worldSpacePosition = a_offset_lightPosition + a_vertex_sphereVertex * a_offset_lightRadius;
+
+  gl_Position = u_composedMatrix * vec4(worldSpacePosition, 1.0);
+
+	v_lightPos = a_offset_lightPosition;
+  v_lightColor = a_offset_lightColor;
+  v_lightRadius = a_offset_lightRadius;
+
+}
+#version 300 es
+
+precision lowp float;
+
+uniform float u_lightEnabled;
+
+in vec3 v_color;
+in vec3 v_worldSpacePosition;
+in vec3 v_worldSpaceNormal;
+
+// out vec4 o_fragColor;
+
+layout(location = 0) out vec4 out_color;
+layout(location = 1) out vec4 out_position;
+layout(location = 2) out vec4 out_normal;
+
+void main()
+{
+  // o_fragColor = vec4(v_color, 1.0);
+
+  out_color = vec4(v_color, 1.0);
+  out_position = vec4(v_worldSpacePosition, 1.0);
+  out_normal = vec4(v_worldSpaceNormal * 0.5 + 0.5, u_lightEnabled);
+}
+#version 300 es
+
+precision highp float;
+
+uniform mat4 u_composedMatrix;
+
+in vec3 a_position;
+in vec3 a_color;
+in vec3 a_normal;
+
+out vec3 v_color;
+out vec3 v_worldSpacePosition;
+out vec3 v_worldSpaceNormal;
+
+void main()
+{
+  gl_Position = u_composedMatrix * vec4(a_position, 1);
+  v_color = a_color;
+  v_worldSpacePosition = a_position;
+  v_worldSpaceNormal = a_normal;
+}
+#version 300 es
+
+precision lowp float;
+
+// uniform lowp sampler2D u_texture;
+uniform lowp sampler2D u_colorTexture;
+uniform sampler2D u_positionTexture;
+uniform lowp sampler2D u_normalTexture;
+uniform lowp sampler2D u_diffuseLightTexture;
+
+uniform vec4 u_sunLight;
+uniform float u_ambientCoef;
+
+
+in vec2 v_texcoord;
+
+out vec4 o_fragColor;
+
+// vec2 applySunLight(vec3 inWorldNormal, vec3 inWorldPos)
+float applySunLight(vec3 inWorldNormal, vec3 inWorldPos)
+{
+  inWorldNormal = normalize(inWorldNormal);
+
+  vec3 lightDir = vec3(0,0,0);
+  if (u_sunLight.w == 0.0) {
+    // sunLight is a direction
+    lightDir = u_sunLight.xyz;
+  } else {
+    // sunLight is a position
+    vec3 preLightDirDiff = inWorldPos - u_sunLight.xyz;
+    float magnitude = length(preLightDirDiff);
+    if (magnitude == 0.0) {
+      return 0.0;
+    }
+    lightDir = preLightDirDiff / magnitude; // normalize
+  }
+
+  float diffuseCoef = max(dot(-lightDir, inWorldNormal.xyz), 0.0);
+
+  return diffuseCoef;
+}
+
+void main()
+{
+  // o_fragColor = texture(u_texture, v_texcoord).rgba;
+
+  vec4 tmpColor = texture(u_colorTexture, v_texcoord);
+  vec4 tmpNormal = texture(u_normalTexture, v_texcoord);
+
+  if (tmpNormal.w < 0.5)
+  {
+    // no light (emissive color)
+    o_fragColor = tmpColor; // raw color
+  }
+  else
+  {
+    // got light (ambient + diffuse color)
+
+    vec4 tmpPosition = texture(u_positionTexture, v_texcoord);
+
+    vec4 tmpDiffuseColor = texture(u_diffuseLightTexture, v_texcoord);
+    float diffuseCoef = tmpDiffuseColor.a;
+
+    float sunLightCoef = applySunLight(tmpNormal.xyz * 2.0 - 1.0, tmpPosition.xyz);
+    sunLightCoef = min(sunLightCoef, 0.7);
+    diffuseCoef = min(diffuseCoef, 1.0);
+
+    float startCoef = max(u_ambientCoef, sunLightCoef);
+    vec3 startColor = tmpColor.rgb * startCoef;
+
+    float extraCoef = diffuseCoef - startCoef;
+    startColor += tmpDiffuseColor.rgb * max(0.0, extraCoef);
+
+    o_fragColor = vec4(startColor, tmpColor.a);
+  }
+
+
+}
+#version 300 es
+
+precision highp float;
+
+uniform mat4 u_composedMatrix;
+
+in vec2 a_position;
+in vec2 a_texcoord;
+
+out vec2 v_texcoord;
+
+void main()
+{
+  gl_Position = u_composedMatrix * vec4(a_position, 0.0, 1.0);
+  v_texcoord = a_texcoord;
+}
+#version 300 es
+
+precision lowp float;
+
+in vec3 v_color;
+// in vec3 v_worldSpacePosition;
+
+out vec4 o_fragColor;
+
+// layout(location = 0) out vec4 out_color;
+// layout(location = 1) out vec4 out_position;
+// layout(location = 2) out vec4 out_normal;
+
+void main()
+{
+  o_fragColor = vec4(v_color, 1.0);
+
+  // out_color = vec4(v_color, 1.0);
+  // out_position = vec4(v_worldSpacePosition, 1.0);
+  // out_normal = vec4(0.0, 0.0, 0.0, 0.0);
+}
+#version 300 es
+
+precision highp float;
+
+uniform mat4 u_composedMatrix;
+
+in vec3 a_position;
+in vec3 a_color;
+
+out vec3 v_color;
+// out vec3 v_worldSpacePosition;
+
+void main()
+{
+  gl_Position = u_composedMatrix * vec4(a_position, 1);
+  v_color = a_color;
+  // v_worldSpacePosition = a_position;
+}
+#version 300 es
+
+precision lowp float;
+
+uniform lowp sampler2D u_texture;
+
+in vec2 v_texcoord;
+in vec3 v_worldSpacePosition;
+
+// out vec4 o_fragColor;
+layout(location = 0) out vec4 out_color;
+layout(location = 1) out vec4 out_position;
+layout(location = 2) out vec4 out_normal;
+
+void main()
+{
+  vec4 color = texture(u_texture, v_texcoord);
+
+  if (color.a < 0.01) {
+    discard;
+  }
+
+  // o_fragColor = vec4(color.rgb, color.a);
+  out_color = color;
+  out_position = vec4(v_worldSpacePosition, 1.0);
+  out_normal = vec4(0.0, 0.0, 0.0, 0.0);
+}
+#version 300 es
+
+precision highp float;
+
+uniform mat4 u_composedMatrix;
+
+in vec3 a_position;
+in vec2 a_texcoord;
+
+// out vec3 v_color;
+out vec3 v_worldSpacePosition;
+out vec2 v_texcoord;
+
+void main()
+{
+  gl_Position = u_composedMatrix * vec4(a_position, 1);
+  v_texcoord = a_texcoord;
+  v_worldSpacePosition = a_position;
+}
